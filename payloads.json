@@ -349,17 +349,17 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v1.99.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v1.99.0/PS5_Cooling_System_Center_v1.99.0.elf",
-      "version": "v1.99.0",
-      "last_update": "2026-11-28",
+      "filename": "PS5_Cooling_System_Center_v2.0.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.0.0/PS5_Cooling_System_Center_v2.0.0.elf",
+      "version": "v2.0.0",
+      "last_update": "2026-11-29",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "category": "Homebrew",
-      "checksum": "b1b57f9ea13b376acaabf3d1763bfdd5e70ade04c91573e4759b0693f192fa4c",
+      "checksum": "45f6f4480a7fcd78274fa321eb2d1c3962823f6164b9841b54c22629555dada5",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "details_url": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/README.md",
-      "release_notes": "Highlights Kraken Mount plays ShadowMountPlus's games while ShadowMountPlus is not running. If ShadowMountPlus is not loaded (after a restart, for example), the app gives Kraken Mount the folders ShadowMountPlus searches after a minute: homebrew and etaHEN/games (internal and on…"
+      "release_notes": "Highlights Profile suggestions per game. The app learns, game by game, how this console behaves – no model, plain statistics you can check. For every session in automatic mode it measures the time 1 °C or more above the target, the fan's jumps of 10 points or more, and the setti…"
     },
     {
       "id": "ps5-game-compressor",
@@ -604,17 +604,17 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.0.5.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.5/ps5upload-13.0.5.elf",
-      "version": "v13.0.5",
+      "filename": "ps5upload-13.0.6.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.6/ps5upload-13.0.6.elf",
+      "version": "v13.0.6",
       "last_update": "2026-11-29",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "category": "PC Tool",
-      "checksum": "a1be3bf9e3eac3a985f20c4e2b009b1e8ff24febf8f0686a948e6bb2c063126f",
+      "checksum": "535bbe7583a0da07e74ee85e9adf797c0f8fddb5885947a36fc3384bfd6dfaec",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/README.md",
-      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.0.5-win-x64-setup.exe (ARM PCs: PS5Upload-13.0.5-win-arm64-setup.exe; to run without installing: PS5Upload-13.0.5-win-x64.zip) | | Mac | PS5Upload-13.0.5-mac-arm64.dmg (Apple Silicon) or PS5Upload-13…"
+      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.0.6-win-x64-setup.exe (ARM PCs: PS5Upload-13.0.6-win-arm64-setup.exe; to run without installing: PS5Upload-13.0.6-win-x64.zip) | | Mac | PS5Upload-13.0.6-mac-arm64.dmg (Apple Silicon) or PS5Upload-13…"
     },
     {
       "id": "recompstore",
