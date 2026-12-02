@@ -119,7 +119,7 @@
       "author": "drakmor",
       "source": "https://github.com/drakmor/nanoDNS/releases",
       "details_url": "https://raw.githubusercontent.com/drakmor/nanoDNS/main/README.md",
-      "release_notes": "IPv6 support Quiet mode Yandex.DNS fix (remove old nanodns.ini) FW PS5 1.00-13.60, PS4 1.00-13.52"
+      "release_notes": "IPv6 support Quiet mode Yandex.DNS fix (remove old nanodns.ini) FW PS5 1.00-13.60, PS4 1.00-14.02"
     },
     {
       "id": "onionhen",
@@ -164,7 +164,7 @@
       "author": "saawant12",
       "source": "https://github.com/saawant12/orbit-store-ps5/releases",
       "details_url": "https://raw.githubusercontent.com/saawant12/orbit-store-ps5/main/README.md",
-      "release_notes": "🎉 OrbitNet is coming soon: online multiplayer for jailbroken PS5s. From the developer of Orbit. Follow along at getorbitnet.com. Orbit can now free up space and make room for your new download and can now also download files from your own custom links. Orbit Store · Native PS5…"
+      "release_notes": "This is the final release of Orbit. It keeps working as-is; there won't be further updates. See the pinned issue for details. Thank you. ❤️ --- 🎉 OrbitNet is coming soon: online multiplayer for jailbroken PS5s. From the developer of Orbit. Follow along at getorbitnet.com. Orbit…"
     },
     {
       "id": "poords4-poords4",
@@ -349,17 +349,17 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.3.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.3.0/PS5_Cooling_System_Center_v2.3.0.elf",
-      "version": "v2.3.0",
-      "last_update": "2026-11-30",
+      "filename": "PS5_Cooling_System_Center_v2.3.2.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.3.2/PS5_Cooling_System_Center_v2.3.2.elf",
+      "version": "v2.3.2",
+      "last_update": "2026-12-01",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "category": "Homebrew",
-      "checksum": "ab2d2c8532fce7093bf161c46a432e72ef85c0fe2fe956621b40dd2ba7e5ac07",
+      "checksum": "d8fbe751cc6820065d39092c019622d7a92c89e5a5c4e54f003f28dedf269140",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "details_url": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/README.md",
-      "release_notes": "Highlights Kraken Mount web interface in one click. The KrakenMount tab now has a \"Kraken Mount web interface\" button at the top, next to \"Search now\", which opens Kraken Mount's own page (port 8097: settings, search folders, games). In the fullscreen app it is in the Triangle m…"
+      "release_notes": "Highlights The two open points of v2.3.1 are tried on the console. v2.3.1 named two blocks as not tried on a console: PS4 games on an extended storage, and the AMPR index of an image with packs. Both were tried on the Slim, and both hold. AMPR index: an image with packs says so…"
     },
     {
       "id": "ps5-game-compressor",
