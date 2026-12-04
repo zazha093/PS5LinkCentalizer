@@ -140,16 +140,16 @@
       "id": "onionhen-beta",
       "name": "onionHEN (beta)",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-02/OnionHEN.elf",
-      "version": "nightly-2026-12-02",
-      "last_update": "2026-12-02",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
+      "version": "v1.0.0-beta2",
+      "last_update": "2026-12-03",
       "description": "Yet another HEN enabler for jailbroken PS5",
       "category": "HEN",
-      "checksum": "d4699c4da309e7dd7060156c5844b1543bd2a5b475faae2a83700ce1ff496155",
+      "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922",
       "author": "aydencharles",
       "source": "https://github.com/aydencharles/onionHEN/releases",
       "details_url": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/README.md",
-      "release_notes": "Automated Release build of main for 2026-12-02 at e04927e, built 2026-12-02 13:17 CST. This is an untested development build. Use the latest stable release unless you want to try new changes early. Changes since v0.9.0: v0.9.0...e04927e OnionHEN.elf SHA-256: d4699c4da309e7dd7060…"
+      "release_notes": "OnionHEN is a homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN. It prepares the system, adds a Toolbox to Settings and the home screen, and brings cheats, XML game patches, an in-game overlay, payload management, and plugin support.…"
     },
     {
       "id": "orbit-store-ps5",
@@ -349,17 +349,17 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.3.2.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.3.2/PS5_Cooling_System_Center_v2.3.2.elf",
-      "version": "v2.3.2",
-      "last_update": "2026-12-01",
+      "filename": "PS5_Cooling_System_Center_v2.5.1.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.1/PS5_Cooling_System_Center_v2.5.1.elf",
+      "version": "v2.5.1",
+      "last_update": "2026-12-03",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "category": "Homebrew",
-      "checksum": "d8fbe751cc6820065d39092c019622d7a92c89e5a5c4e54f003f28dedf269140",
+      "checksum": "c2e878f2b636a34381fa75849fade536f87f497cdcf8a97cdb1f0d43bac03508",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "details_url": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/README.md",
-      "release_notes": "Highlights The two open points of v2.3.1 are tried on the console. v2.3.1 named two blocks as not tried on a console: PS4 games on an extended storage, and the AMPR index of an image with packs. Both were tried on the Slim, and both hold. AMPR index: an image with packs says so…"
+      "release_notes": "Highlights Startup profile after 5 s instead of 25 s: The payload profile marked as startup profile now runs about 5 seconds after the app has started (before: 25 seconds). If you start a game patch with it and then the game, you no longer have to wait. If a profile needs a long…"
     },
     {
       "id": "ps5-game-compressor",
@@ -604,17 +604,17 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.0.21.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.21/ps5upload-13.0.21.elf",
-      "version": "v13.0.21",
-      "last_update": "2026-12-03",
+      "filename": "ps5upload-13.1.0.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.0/ps5upload-13.1.0.elf",
+      "version": "v13.1.0",
+      "last_update": "2026-12-04",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "category": "PC Tool",
-      "checksum": "64e56f877a1a3839537892cdcb36ea04055e39bd03f9d351f676f577bdb45294",
+      "checksum": "6b9214d02d615b4070358a71fdad7591a1f13c844718c8704faef2ada21b9135",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/README.md",
-      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.0.21-win-x64-setup.exe (ARM PCs: PS5Upload-13.0.21-win-arm64-setup.exe; to run without installing: PS5Upload-13.0.21-win-x64.zip) | | Mac | PS5Upload-13.0.21-mac-arm64.dmg (Apple Silicon) or PS5Uploa…"
+      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.1.0-win-x64-setup.exe (ARM PCs: PS5Upload-13.1.0-win-arm64-setup.exe; to run without installing: PS5Upload-13.1.0-win-x64.zip) | | Mac | PS5Upload-13.1.0-mac-arm64.dmg (Apple Silicon) or PS5Upload-13…"
     },
     {
       "id": "recompstore",
