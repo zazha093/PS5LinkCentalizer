@@ -349,17 +349,17 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.5.1.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.1/PS5_Cooling_System_Center_v2.5.1.elf",
-      "version": "v2.5.1",
-      "last_update": "2026-12-03",
+      "filename": "PS5_Cooling_System_Center_v2.5.3.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.3/PS5_Cooling_System_Center_v2.5.3.elf",
+      "version": "v2.5.3",
+      "last_update": "2026-12-04",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "category": "Homebrew",
-      "checksum": "c2e878f2b636a34381fa75849fade536f87f497cdcf8a97cdb1f0d43bac03508",
+      "checksum": "c361a8a5f618da2d9954ab649dc961d89fdae175806f3f30f770526161e35295",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "details_url": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/README.md",
-      "release_notes": "Highlights Startup profile after 5 s instead of 25 s: The payload profile marked as startup profile now runs about 5 seconds after the app has started (before: 25 seconds). If you start a game patch with it and then the game, you no longer have to wait. If a profile needs a long…"
+      "release_notes": "Highlights No eject while a running game has the drive mounted: If ShadowMountPlus has mounted a USB drive into the sandbox of a running game (it does that for games with a fakelib or a backport), the app no longer ejects it. It says which game holds the drive: close the game fi…"
     },
     {
       "id": "ps5-game-compressor",
@@ -604,17 +604,17 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.0.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.0/ps5upload-13.1.0.elf",
-      "version": "v13.1.0",
+      "filename": "ps5upload-13.1.2.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.2/ps5upload-13.1.2.elf",
+      "version": "v13.1.2",
       "last_update": "2026-12-04",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "category": "PC Tool",
-      "checksum": "6b9214d02d615b4070358a71fdad7591a1f13c844718c8704faef2ada21b9135",
+      "checksum": "c41363867c04f2e7e0bc269085c4deb5013f086859381b13fa2eee399e3f6fcc",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/README.md",
-      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.1.0-win-x64-setup.exe (ARM PCs: PS5Upload-13.1.0-win-arm64-setup.exe; to run without installing: PS5Upload-13.1.0-win-x64.zip) | | Mac | PS5Upload-13.1.0-mac-arm64.dmg (Apple Silicon) or PS5Upload-13…"
+      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.1.2-win-x64-setup.exe (ARM PCs: PS5Upload-13.1.2-win-arm64-setup.exe; to run without installing: PS5Upload-13.1.2-win-x64.zip) | | Mac | PS5Upload-13.1.2-mac-arm64.dmg (Apple Silicon) or PS5Upload-13…"
     },
     {
       "id": "recompstore",
