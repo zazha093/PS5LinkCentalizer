@@ -140,16 +140,16 @@
       "id": "onionhen-beta",
       "name": "onionHEN (beta)",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
-      "version": "v1.0.0-beta2",
-      "last_update": "2026-12-03",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-05/OnionHEN.elf",
+      "version": "nightly-2026-12-05",
+      "last_update": "2026-12-04",
       "description": "Yet another HEN enabler for jailbroken PS5",
       "category": "HEN",
-      "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922",
+      "checksum": "ed4e998637888eda6dd610bbd950611fb6614c8f01719c8fef6d694de3eb244b",
       "author": "aydencharles",
       "source": "https://github.com/aydencharles/onionHEN/releases",
       "details_url": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/README.md",
-      "release_notes": "OnionHEN is a homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN. It prepares the system, adds a Toolbox to Settings and the home screen, and brings cheats, XML game patches, an in-game overlay, payload management, and plugin support.…"
+      "release_notes": "Automated Release build of main for 2026-12-05 at 77de7c2, built 2026-12-05 06:28 CST. This is an untested development build. Use the latest stable release unless you want to try new changes early. Changes since previous nightly (nightly-2026-12-04): 286de65...77de7c2 Changes si…"
     },
     {
       "id": "orbit-store-ps5",
@@ -394,17 +394,17 @@
     {
       "id": "ps5-payload-manager",
       "name": "ps5-payload-manager",
-      "filename": "pldmgr_v0.6.5.elf",
-      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
-      "version": "v0.6.5",
-      "last_update": "2026-11-30",
+      "filename": "pldmgr_v0.6.6.elf",
+      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.6/pldmgr_v0.6.6.elf",
+      "version": "v0.6.6",
+      "last_update": "2026-12-05",
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
       "category": "Payload",
-      "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d",
+      "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
       "source": "https://github.com/itsPLK/ps5-payload-manager/releases",
       "details_url": "https://raw.githubusercontent.com/itsPLK/ps5-payload-manager/main/README.md",
-      "release_notes": "Changelog 🚀 Features & UX Improvements Payload API: Other payloads can now check for and install their own updates, and start installed payloads, through a small HTTP API (/api/v1/) instead of touching Payload Manager's files. Updates come from the same catalog the payload was…"
+      "release_notes": "Changelog 🛠️ Bug Fixes \"Service Restored\" Notifications: Removed the web server health check added in v0.6.4. On some setups it kept restarting the server and showing \"Service Restored\" every few seconds (#190). Stuck \"Could not resolve hostname\": Fixed DNS lookups staying brok…"
     },
     {
       "id": "ps5-pkg-manager",
@@ -604,17 +604,17 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.2.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.2/ps5upload-13.1.2.elf",
-      "version": "v13.1.2",
-      "last_update": "2026-12-04",
+      "filename": "ps5upload-13.1.4.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.4/ps5upload-13.1.4.elf",
+      "version": "v13.1.4",
+      "last_update": "2026-12-05",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "category": "PC Tool",
-      "checksum": "c41363867c04f2e7e0bc269085c4deb5013f086859381b13fa2eee399e3f6fcc",
+      "checksum": "8627f93197ca6d27be4c6bf5e314ad57716b751a8e3a213e10e9aff47b9a3227",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/README.md",
-      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.1.2-win-x64-setup.exe (ARM PCs: PS5Upload-13.1.2-win-arm64-setup.exe; to run without installing: PS5Upload-13.1.2-win-x64.zip) | | Mac | PS5Upload-13.1.2-mac-arm64.dmg (Apple Silicon) or PS5Upload-13…"
+      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.1.4-win-x64-setup.exe (ARM PCs: PS5Upload-13.1.4-win-arm64-setup.exe; to run without installing: PS5Upload-13.1.4-win-x64.zip) | | Mac | PS5Upload-13.1.4-mac-arm64.dmg (Apple Silicon) or PS5Upload-13…"
     },
     {
       "id": "recompstore",
