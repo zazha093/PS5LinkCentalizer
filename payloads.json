@@ -122,34 +122,19 @@
       "release_notes": "IPv6 support Quiet mode Yandex.DNS fix (remove old nanodns.ini) FW PS5 1.00-13.60, PS4 1.00-14.02"
     },
     {
-      "id": "onionhen",
-      "name": "onionHEN",
-      "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v0.9.0/OnionHEN.elf",
-      "version": "v0.9.0",
-      "last_update": "2026-10-15",
-      "description": "Yet another HEN enabler for jailbroken PS5",
-      "category": "HEN",
-      "checksum": "1f1f7c883d5d998be1d95d7d80b718f85180f8156f257661b0f445a7c6b7c212",
-      "author": "aydencharles",
-      "source": "https://github.com/aydencharles/onionHEN/releases",
-      "details_url": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/README.md",
-      "release_notes": "OnionHEN is a homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN. It prepares the system, injects a Toolbox into the home screen, and adds cheats, a game overlay, payload management, and background services. Version: v0.9.0 is the stable re…"
-    },
-    {
       "id": "onionhen-beta",
       "name": "onionHEN (beta)",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-05/OnionHEN.elf",
-      "version": "nightly-2026-12-05",
-      "last_update": "2026-12-04",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
+      "version": "v1.0.0-beta3",
+      "last_update": "2026-12-07",
       "description": "Yet another HEN enabler for jailbroken PS5",
       "category": "HEN",
-      "checksum": "ed4e998637888eda6dd610bbd950611fb6614c8f01719c8fef6d694de3eb244b",
+      "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
       "author": "aydencharles",
       "source": "https://github.com/aydencharles/onionHEN/releases",
       "details_url": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/README.md",
-      "release_notes": "Automated Release build of main for 2026-12-05 at 77de7c2, built 2026-12-05 06:28 CST. This is an untested development build. Use the latest stable release unless you want to try new changes early. Changes since previous nightly (nightly-2026-12-04): 286de65...77de7c2 Changes si…"
+      "release_notes": "OnionHEN is a homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN. It prepares the system, adds a Toolbox to Settings and the home screen, and brings cheats, XML game patches, an in-game overlay, payload management, and plugin support.…"
     },
     {
       "id": "orbit-store-ps5",
@@ -484,32 +469,32 @@
     {
       "id": "ps5-web-file-manager-web-file-mgr",
       "name": "ps5-web-file-manager · web-file-mgr",
-      "filename": "web-file-mgr-v1.15.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15/web-file-mgr-v1.15.elf",
-      "version": "v1.15",
-      "last_update": "2026-11-26",
+      "filename": "web-file-mgr-v1.15b.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15b/web-file-mgr-v1.15b.elf",
+      "version": "v1.15b",
+      "last_update": "2026-12-07",
       "description": "A file manager for PS5 with a web UI.",
       "category": "Homebrew",
-      "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
+      "checksum": "3acdc0dd415ba6929fdca84d8c6698d92c72111847aae3f27c5a698d0235d8b5",
       "author": "owendswang",
       "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
       "details_url": "https://raw.githubusercontent.com/owendswang/ps5-web-file-manager/main/README.md",
-      "release_notes": "Change logs: Added NTFS USB drive support. Read/Write and PKG install from. Fixed PKG files remaining locked after installation transfers or icon previews. Updated browser fullscreen submodule. Only added a fixed offsets for FW 10.20. Other small tweaks. wfm-7zip-helper.elf upda…"
+      "release_notes": "Change logs: Update ntfs-3g to 2026.11.23. Flush NTFS writes before reporting success and fix inode leaks during concurrent reads and failed closes. Show transfer completion alerts after the progress overlay closes and the file list refreshes. Bound request path length when matc…"
     },
     {
       "id": "ps5-web-file-manager-wfm-7zip-helper",
       "name": "ps5-web-file-manager · wfm-7zip-helper",
       "filename": "wfm-7zip-helper.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15/wfm-7zip-helper.elf",
-      "version": "v1.15",
-      "last_update": "2026-11-26",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15b/wfm-7zip-helper.elf",
+      "version": "v1.15b",
+      "last_update": "2026-12-07",
       "description": "A file manager for PS5 with a web UI.",
       "category": "Homebrew",
       "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
       "author": "owendswang",
       "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
       "details_url": "https://raw.githubusercontent.com/owendswang/ps5-web-file-manager/main/README.md",
-      "release_notes": "Change logs: Added NTFS USB drive support. Read/Write and PKG install from. Fixed PKG files remaining locked after installation transfers or icon previews. Updated browser fullscreen submodule. Only added a fixed offsets for FW 10.20. Other small tweaks. wfm-7zip-helper.elf upda…"
+      "release_notes": "Change logs: Update ntfs-3g to 2026.11.23. Flush NTFS writes before reporting success and fix inode leaks during concurrent reads and failed closes. Show transfer completion alerts after the progress overlay closes and the file list refreshes. Bound request path length when matc…"
     },
     {
       "id": "ps5-webkit-autoloader",
@@ -604,17 +589,17 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.10.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/ps5upload-13.1.10.elf",
-      "version": "v13.1.10",
-      "last_update": "2026-12-06",
+      "filename": "ps5upload-13.1.13.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.13/ps5upload-13.1.13.elf",
+      "version": "v13.1.13",
+      "last_update": "2026-12-07",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "category": "PC Tool",
-      "checksum": "6bf0789e619a249e8fdc6af278491859c63810b75bdb391ea5fa8cb622e975ed",
+      "checksum": "03e8486fa9b3ad736d1553d0b5393f75dca20cdf9891d386fee8e773d7021e81",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/README.md",
-      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.1.10-win-x64-setup.exe (ARM PCs: PS5Upload-13.1.10-win-arm64-setup.exe; to run without installing: PS5Upload-13.1.10-win-x64.zip) | | Mac | PS5Upload-13.1.10-mac-arm64.dmg (Apple Silicon) or PS5Uploa…"
+      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.1.13-win-x64-setup.exe (ARM PCs: PS5Upload-13.1.13-win-arm64-setup.exe; to run without installing: PS5Upload-13.1.13-win-x64.zip) | | Mac | PS5Upload-13.1.13-mac-arm64.dmg (Apple Silicon) or PS5Uploa…"
     },
     {
       "id": "recompstore",
