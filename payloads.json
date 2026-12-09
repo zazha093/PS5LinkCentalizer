@@ -334,17 +334,17 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.7.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.7.0/PS5_Cooling_System_Center_v2.7.0.elf",
-      "version": "v2.7.0",
+      "filename": "PS5_Cooling_System_Center_v2.8.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.8.0/PS5_Cooling_System_Center_v2.8.0.elf",
+      "version": "v2.8.0",
       "last_update": "2026-12-08",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "category": "Homebrew",
-      "checksum": "24c45096ba378b3818cf96523098c06ac5f8a8f6830117e7ece245f3b77604b5",
+      "checksum": "9f75cae02fa7cc7bd481d18151eaae02775c379abc7558b5df87b4ffde697ef7",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "details_url": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/README.md",
-      "release_notes": "Highlights Automatic backup of saved data: If you switch it on, the app backs up a game's saved data by itself as soon as the game ends – but only if the data has changed. Keep only the newest: \"Keep per game\" (0 to 100, 10 by default) removes older automatic backups of a game b…"
+      "release_notes": "Highlights Updates from within the app: Once a day the app asks GitHub for a new version and shows a note – in the browser and in the fullscreen app. \"Update now\" downloads the app and only the tiles that are already on the console, checks every file and starts the new version.…"
     },
     {
       "id": "ps5-game-compressor",
@@ -589,17 +589,17 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.18.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.18/ps5upload-13.1.18.elf",
-      "version": "v13.1.18",
+      "filename": "ps5upload-13.1.20.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/ps5upload-13.1.20.elf",
+      "version": "v13.1.20",
       "last_update": "2026-12-08",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "category": "PC Tool",
-      "checksum": "3a6380953e4b81642b08e9886f658ba76ebd34c88d408c1f262b52e36b85dfe5",
+      "checksum": "082574651a2e67444c0d45eb13d51d1c688d58545ca37a01ac71619fa8d1daea",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/README.md",
-      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.1.18-win-x64-setup.exe (ARM PCs: PS5Upload-13.1.18-win-arm64-setup.exe; to run without installing: PS5Upload-13.1.18-win-x64.zip) | | Mac | PS5Upload-13.1.18-mac-arm64.dmg (Apple Silicon) or PS5Uploa…"
+      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.1.20-win-x64-setup.exe (ARM PCs: PS5Upload-13.1.20-win-arm64-setup.exe; to run without installing: PS5Upload-13.1.20-win-x64.zip) | | Mac | PS5Upload-13.1.20-mac-arm64.dmg (Apple Silicon) or PS5Uploa…"
     },
     {
       "id": "recompstore",
