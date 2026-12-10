@@ -469,32 +469,32 @@
     {
       "id": "ps5-web-file-manager-web-file-mgr",
       "name": "ps5-web-file-manager · web-file-mgr",
-      "filename": "web-file-mgr-v1.15b.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15b/web-file-mgr-v1.15b.elf",
-      "version": "v1.15b",
-      "last_update": "2026-12-07",
+      "filename": "web-file-mgr-v1.16.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.16/web-file-mgr-v1.16.elf",
+      "version": "v1.16",
+      "last_update": "2026-12-09",
       "description": "A file manager for PS5 with a web UI.",
       "category": "Homebrew",
-      "checksum": "3acdc0dd415ba6929fdca84d8c6698d92c72111847aae3f27c5a698d0235d8b5",
+      "checksum": "ffbcb33767ff746a6a756b2b2835b27b08e58678b054cab6f46fcb0769f15471",
       "author": "owendswang",
       "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
       "details_url": "https://raw.githubusercontent.com/owendswang/ps5-web-file-manager/main/README.md",
-      "release_notes": "Change logs: Update ntfs-3g to 2026.11.23. Flush NTFS writes before reporting success and fix inode leaks during concurrent reads and failed closes. Show transfer completion alerts after the progress overlay closes and the file list refreshes. Bound request path length when matc…"
+      "release_notes": "Change logs: Break the curse of low speed write to the internal disk /data/ on low firmware version, around 150MB/s. Some UI fixes and backend optimization. wfm-7zip-helper.elf is still v26.06-0."
     },
     {
       "id": "ps5-web-file-manager-wfm-7zip-helper",
       "name": "ps5-web-file-manager · wfm-7zip-helper",
       "filename": "wfm-7zip-helper.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15b/wfm-7zip-helper.elf",
-      "version": "v1.15b",
-      "last_update": "2026-12-07",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.16/wfm-7zip-helper.elf",
+      "version": "v1.16",
+      "last_update": "2026-12-09",
       "description": "A file manager for PS5 with a web UI.",
       "category": "Homebrew",
       "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
       "author": "owendswang",
       "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
       "details_url": "https://raw.githubusercontent.com/owendswang/ps5-web-file-manager/main/README.md",
-      "release_notes": "Change logs: Update ntfs-3g to 2026.11.23. Flush NTFS writes before reporting success and fix inode leaks during concurrent reads and failed closes. Show transfer completion alerts after the progress overlay closes and the file list refreshes. Bound request path length when matc…"
+      "release_notes": "Change logs: Break the curse of low speed write to the internal disk /data/ on low firmware version, around 150MB/s. Some UI fixes and backend optimization. wfm-7zip-helper.elf is still v26.06-0."
     },
     {
       "id": "ps5-webkit-autoloader",
@@ -589,17 +589,17 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.20.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/ps5upload-13.1.20.elf",
-      "version": "v13.1.20",
-      "last_update": "2026-12-08",
+      "filename": "ps5upload-13.1.23.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.23/ps5upload-13.1.23.elf",
+      "version": "v13.1.23",
+      "last_update": "2026-12-10",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "category": "PC Tool",
-      "checksum": "082574651a2e67444c0d45eb13d51d1c688d58545ca37a01ac71619fa8d1daea",
+      "checksum": "f599a2449969132ee32eb136e426d5384ce092738c3658ccb30f7916fc52c398",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/README.md",
-      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.1.20-win-x64-setup.exe (ARM PCs: PS5Upload-13.1.20-win-arm64-setup.exe; to run without installing: PS5Upload-13.1.20-win-x64.zip) | | Mac | PS5Upload-13.1.20-mac-arm64.dmg (Apple Silicon) or PS5Uploa…"
+      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.1.23-win-x64-setup.exe (ARM PCs: PS5Upload-13.1.23-win-arm64-setup.exe; to run without installing: PS5Upload-13.1.23-win-x64.zip) | | Mac | PS5Upload-13.1.23-mac-arm64.dmg (Apple Silicon) or PS5Uploa…"
     },
     {
       "id": "recompstore",
