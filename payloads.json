@@ -125,12 +125,12 @@
       "id": "onionhen-beta",
       "name": "onionHEN (beta)",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf",
-      "version": "v1.0.0-beta4",
-      "last_update": "2026-12-09",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta5/OnionHEN.elf",
+      "version": "v1.0.0-beta5",
+      "last_update": "2026-12-10",
       "description": "Yet another HEN enabler for jailbroken PS5",
       "category": "HEN",
-      "checksum": "3bc848afabb262ad35220dbe482bd5de16fbbf04c13369c1c5bfe1f3dffa68f0",
+      "checksum": "ee7335fc41cffdcd7702f0db141aaaba7c51fab96a1e485f6ec4f063e8bfa051",
       "author": "aydencharles",
       "source": "https://github.com/aydencharles/onionHEN/releases",
       "details_url": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/README.md",
@@ -334,17 +334,17 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.8.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.8.0/PS5_Cooling_System_Center_v2.8.0.elf",
-      "version": "v2.8.0",
-      "last_update": "2026-12-08",
+      "filename": "PS5_Cooling_System_Center_v2.10.2.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.10.2/PS5_Cooling_System_Center_v2.10.2.elf",
+      "version": "v2.10.2",
+      "last_update": "2026-12-10",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "category": "Homebrew",
-      "checksum": "9f75cae02fa7cc7bd481d18151eaae02775c379abc7558b5df87b4ffde697ef7",
+      "checksum": "c88d6110f2ccfa769a86e41585509b02d9025fbba734ccadc3470d8d173cbb0e",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "details_url": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/README.md",
-      "release_notes": "Highlights Updates from within the app: Once a day the app asks GitHub for a new version and shows a note – in the browser and in the fullscreen app. \"Update now\" downloads the app and only the tiles that are already on the console, checks every file and starts the new version.…"
+      "release_notes": "Highlights See what is new before updating: \"Update now\" first lists the highlights of the new version. A new version is announced once by a notice at the top left of the console – even when the app is not open. Fullscreen app: \"Update now\" is also the first entry of the Options…"
     },
     {
       "id": "ps5-game-compressor",
@@ -479,7 +479,7 @@
       "author": "owendswang",
       "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
       "details_url": "https://raw.githubusercontent.com/owendswang/ps5-web-file-manager/main/README.md",
-      "release_notes": "Change logs: Break the curse of low speed write to the internal disk /data/ on low firmware version, around 150MB/s. Some UI fixes and backend optimization. wfm-7zip-helper.elf is still v26.06-0."
+      "release_notes": "Change logs: Break the curse of low speed write to the internal disk /data/ on low firmware version. Around 150MB/s as I tested on FW 4.03. Some UI fixes and backend optimization. wfm-7zip-helper.elf is still v26.06-0."
     },
     {
       "id": "ps5-web-file-manager-wfm-7zip-helper",
@@ -494,7 +494,7 @@
       "author": "owendswang",
       "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
       "details_url": "https://raw.githubusercontent.com/owendswang/ps5-web-file-manager/main/README.md",
-      "release_notes": "Change logs: Break the curse of low speed write to the internal disk /data/ on low firmware version, around 150MB/s. Some UI fixes and backend optimization. wfm-7zip-helper.elf is still v26.06-0."
+      "release_notes": "Change logs: Break the curse of low speed write to the internal disk /data/ on low firmware version. Around 150MB/s as I tested on FW 4.03. Some UI fixes and backend optimization. wfm-7zip-helper.elf is still v26.06-0."
     },
     {
       "id": "ps5-webkit-autoloader",
@@ -510,6 +510,21 @@
       "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
       "details_url": "https://raw.githubusercontent.com/itsPLK/ps5-webkit-autoloader/main/README.md",
       "release_notes": "Changelog Dependencies Updated @ufm42's Wobkot to 728f988 Relapse now works fully offline. Updated ps5-unified-autoloader to v0.1.8 includes bundled Payload Manager v0.6.6 Updated ps5-elfldr to v0.28 Changed Dropped the Poops payload; Wobkot Relapse is the only kernel exploit. -…"
+    },
+    {
+      "id": "ps5-webkit-autoloader-beta",
+      "name": "ps5-webkit-autoloader (beta)",
+      "filename": "webkit-autoloader-installer_v0.9.1-pre-8736bec.elf",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1-pre-8736bec/webkit-autoloader-installer_v0.9.1-pre-8736bec.elf",
+      "version": "v0.9.1-pre-8736bec",
+      "last_update": "2026-12-10",
+      "description": "An automated payload loader for exploited PS5 consoles",
+      "category": "Exploit",
+      "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
+      "author": "itsPLK",
+      "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
+      "details_url": "https://raw.githubusercontent.com/itsPLK/ps5-webkit-autoloader/main/README.md",
+      "release_notes": "[!WARNING] This is a pre-release / test build from branch main. It is intended for early testing and may contain bugs, experimental features, or unfinished changes. Discussion topic for this release Downloads | Platform | File | |---|---| | PS5 (installer payload) | webkit-autol…"
     },
     {
       "id": "ps5library",
@@ -589,17 +604,17 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.23.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.23/ps5upload-13.1.23.elf",
-      "version": "v13.1.23",
+      "filename": "ps5upload-13.1.26.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/ps5upload-13.1.26.elf",
+      "version": "v13.1.26",
       "last_update": "2026-12-10",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "category": "PC Tool",
-      "checksum": "f599a2449969132ee32eb136e426d5384ce092738c3658ccb30f7916fc52c398",
+      "checksum": "fdfd94e3ce1815476352b66e14280298053fa8e81c89e00716d1a81b6eec4191",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/README.md",
-      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.1.23-win-x64-setup.exe (ARM PCs: PS5Upload-13.1.23-win-arm64-setup.exe; to run without installing: PS5Upload-13.1.23-win-x64.zip) | | Mac | PS5Upload-13.1.23-mac-arm64.dmg (Apple Silicon) or PS5Uploa…"
+      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.1.26-win-x64-setup.exe (ARM PCs: PS5Upload-13.1.26-win-arm64-setup.exe; to run without installing: PS5Upload-13.1.26-win-x64.zip) | | Mac | PS5Upload-13.1.26-mac-arm64.dmg (Apple Silicon) or PS5Uploa…"
     },
     {
       "id": "recompstore",
