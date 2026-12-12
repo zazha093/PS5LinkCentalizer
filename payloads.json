@@ -334,17 +334,17 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.11.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.11.0/PS5_Cooling_System_Center_v2.11.0.elf",
-      "version": "v2.11.0",
-      "last_update": "2026-12-11",
+      "filename": "PS5_Cooling_System_Center_v2.13.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.13.0/PS5_Cooling_System_Center_v2.13.0.elf",
+      "version": "v2.13.0",
+      "last_update": "2026-12-12",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "category": "Homebrew",
-      "checksum": "e73ea130ad1026b4564f1d323e9623fe5498a8216b2b655edb089de253b5fc7e",
+      "checksum": "1911b07223f2e2c2366b566165b82b5563e2c4966ef490dd041cae088b7183c1",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "details_url": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/README.md",
-      "release_notes": "Highlights Change permissions in the file manager: a new \"Permissions …\" entry in the ⋯ menu of every file and folder. The whole system can now be changed in the file manager – no more \"view only\" for system folders and drives as a whole. A clear warning in the system area of th…"
+      "release_notes": "Highlights New games show up within 5 seconds of ShadowMountPlus registering them – in the browser and in the fullscreen app, also on USB and M.2. \"Being registered\" above the game list: a freshly copied game folder is shown at once, and after 2 minutes without registration the…"
     },
     {
       "id": "ps5-game-compressor",
@@ -604,17 +604,17 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.29.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.29/ps5upload-13.1.29.elf",
-      "version": "v13.1.29",
-      "last_update": "2026-12-11",
+      "filename": "ps5upload-13.1.31.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.31/ps5upload-13.1.31.elf",
+      "version": "v13.1.31",
+      "last_update": "2026-12-12",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "category": "PC Tool",
-      "checksum": "745acf8058655393d52f9d37195f9c962d86675ea4e17cfe67c399e43cf0930e",
+      "checksum": "e6f69abd9a870e3eb87b2e1dd0925215c28c9b30658f6ce8cea4b1cad54c9388",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/README.md",
-      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.1.29-win-x64-setup.exe (ARM PCs: PS5Upload-13.1.29-win-arm64-setup.exe; to run without installing: PS5Upload-13.1.29-win-x64.zip) | | Mac | PS5Upload-13.1.29-mac-arm64.dmg (Apple Silicon) or PS5Uploa…"
+      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.1.31-win-x64-setup.exe (ARM PCs: PS5Upload-13.1.31-win-arm64-setup.exe; to run without installing: PS5Upload-13.1.31-win-x64.zip) | | Mac | PS5Upload-13.1.31-mac-arm64.dmg (Apple Silicon) or PS5Uploa…"
     },
     {
       "id": "recompstore",

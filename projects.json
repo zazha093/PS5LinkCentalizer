@@ -19,8 +19,6 @@
   { "repo": "pegasus-ps5/pegasus-dl",                      "category": "Homebrew" },
   { "repo": "phantomptr/ps5upload",                        "category": "PC Tool" },
   { "repo": "StonedModder/PS-DiscordPresence",             "category": "PC Tool" },
-  { "repo": "SvenGDK/Prospero-Explorer",                   "category": "Homebrew" },
-  { "repo": "SvenGDK/Prospero-Multi-Tools",                "category": "PC Tool", "install": {"zip":"ProsperoMultiTools"} },
   { "repo": "Swordpdf/PS5SX2",                             "category": "Emulator" },
   { "repo": "holdmysocks/ps5-tailscale",                   "category": "Network", "firmware": "7.00-13.60" },
   { "repo": "premohq/PS5CEMU-HAR",                         "category": "Emulator" },
