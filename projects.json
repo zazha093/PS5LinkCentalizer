@@ -55,5 +55,6 @@
   { "repo": "niakw/Prospero.Eden-Encore",                  "category": "Emulator" },
   { "repo": "notmaj0r/CheatRunner",                        "category": "Cheats" },
   { "repo": "elripalda/RecompStore",                       "category": "Payload" },
-  { "repo": "soniciso1/poopicker",                         "category": "Exploit" }
+  { "repo": "soniciso1/poopicker",                         "category": "Exploit" },
+  { "repo": "Phoenixx1202/Spectrum-Library",               "category": "Homebrew" }
 ]

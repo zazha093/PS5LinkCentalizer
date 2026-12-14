@@ -48,14 +48,6 @@
     "offlineSince": "2026-11-14"
   },
   {
-    "repo": "Phoenixx1202/Spectrum-Library",
-    "name": "Spectrum-Library",
-    "description": "",
-    "category": "Homebrew",
-    "lastVersion": "1.4.9",
-    "offlineSince": "2026-11-26"
-  },
-  {
     "repo": "SvenGDK/Prospero-Explorer",
     "name": "Prospero-Explorer",
     "description": "A file explorer homebrew application for the PS5 console, written in C# on top of the SharpProspero SDK.",
