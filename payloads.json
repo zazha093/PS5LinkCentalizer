@@ -334,17 +334,17 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.14.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.14.0/PS5_Cooling_System_Center_v2.14.0.elf",
-      "version": "v2.14.0",
-      "last_update": "2026-12-14",
+      "filename": "PS5_Cooling_System_Center_v2.15.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.0/PS5_Cooling_System_Center_v2.15.0.elf",
+      "version": "v2.15.0",
+      "last_update": "2026-12-19",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "category": "Homebrew",
-      "checksum": "8c87ef8eaade2df5c5e3f8304fc672d846715c9e0d1fdf24c101465a20133a78",
+      "checksum": "346a74fe236cf6e73bd561deebfea6855824ac2785bf5c4e8727f1d231d1611d",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "details_url": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/README.md",
-      "release_notes": "Highlights Kraken Mount 0.5.1 plays PS4 games: PS4 game folders, images and fake-signed PS4 game packages (.pkg) run without installation – from the internal SSD, USB and now also the M.2 SSD. PS4 games from the M.2 SSD: a PS4 package on the M.2 now starts instead of failing wit…"
+      "release_notes": "Highlights PS4 games with trophies: the new format \"PS4-PKG (with trophies) · for Kraken Mount\" turns a PS4 game folder or image into a PS4 package. Started through Kraken Mount, the console registers the game's trophies, and \"Trophy registration failed\" no longer appears. Dump…"
     },
     {
       "id": "ps5-game-compressor",
