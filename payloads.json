@@ -304,17 +304,17 @@
     {
       "id": "ps5-account-tools",
       "name": "ps5-account-tools",
-      "filename": "ps5-account-tools-v1.2.elf",
-      "url": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.2/ps5-account-tools-v1.2.elf",
-      "version": "v1.2",
-      "last_update": "2026-09-19",
+      "filename": "ps5-account-tools-v1.3.elf",
+      "url": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.3/ps5-account-tools-v1.3.elf",
+      "version": "v1.3",
+      "last_update": "2026-12-19",
       "description": "",
       "category": "PC Tool",
-      "checksum": "2e1402d8c088afda55280b28fcc66ccb870528ec948d10ea586088f60f723f2a",
+      "checksum": "1fab0ad19b8cea680935417b35d7263a62979a85dab6b5e8e20fd99ff3d9d91e",
       "author": "MangoScango",
       "source": "https://github.com/MangoScango/ps5-account-tools/releases",
       "details_url": "https://raw.githubusercontent.com/MangoScango/ps5-account-tools/main/README.md",
-      "release_notes": "Compile with latest SDK (13.60 prep)"
+      "release_notes": "When activating an account, the tool with suggest existing ids tied to game saves or licenses found on the console. Useful if you've deactivated an account that has content tied to it and don't know the account id to restore it."
     },
     {
       "id": "ps5-app-dumper",
@@ -334,17 +334,17 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.15.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.0/PS5_Cooling_System_Center_v2.15.0.elf",
-      "version": "v2.15.0",
+      "filename": "PS5_Cooling_System_Center_v2.15.1.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.1/PS5_Cooling_System_Center_v2.15.1.elf",
+      "version": "v2.15.1",
       "last_update": "2026-12-19",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "category": "Homebrew",
-      "checksum": "346a74fe236cf6e73bd561deebfea6855824ac2785bf5c4e8727f1d231d1611d",
+      "checksum": "1e4f41893535e7e33f553519b985874822a82027a169949cdb5b921ce1baaf07",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "details_url": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/README.md",
-      "release_notes": "Highlights PS4 games with trophies: the new format \"PS4-PKG (with trophies) · for Kraken Mount\" turns a PS4 game folder or image into a PS4 package. Started through Kraken Mount, the console registers the game's trophies, and \"Trophy registration failed\" no longer appears. Dump…"
+      "release_notes": "Highlights Deleting games installed from a disc, the store or a package works again: the console uninstalls them, as its own \"Delete\" does. Fixes Games installed from a disc, the store or a package: ShadowMountPlus has listed them too since 1.7-beta4, and the delete plan took th…"
     },
     {
       "id": "ps5-game-compressor",
