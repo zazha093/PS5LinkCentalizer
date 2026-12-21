@@ -32,6 +32,21 @@
       "release_notes": "etaHEN 2.5B Unified r1 — PS5 11.00–13.60 The multi-firmware line is now the main release. This unofficial etaHEN update combines the controller-input startup fix, a Toolbox card positioned to the left of PlayStation Store, system/game plugin improvements, and working PS4/PS5 FPS…"
     },
     {
+      "id": "etahen-11.00-13.60-beta",
+      "name": "etahen-11.00-13.60 (beta)",
+      "filename": "etaHEN-14.00-14.10-experimental.elf",
+      "url": "https://github.com/GronedWaffel/etahen-11.00-13.60/releases/download/v2.5B-14x-experimental.1/etaHEN-14.00-14.10-experimental.elf",
+      "version": "v2.5B-14x-experimental.1",
+      "last_update": "2026-12-20",
+      "description": "Unofficial etaHEN 2.5B unified PS5 11.00-13.60 port: Toolbox, plugins and PS4/PS5 FPS. Original etaHEN by LightningMods and contributors.",
+      "category": "HEN (Unofficial)",
+      "checksum": "dabe95f9c0fa91871bfbbafadc018eb7ce9ec049d612f4e9cb697c4fd2d122bb",
+      "author": "GronedWaffel",
+      "source": "https://github.com/GronedWaffel/etahen-11.00-13.60/releases",
+      "details_url": "https://raw.githubusercontent.com/GronedWaffel/etahen-11.00-13.60/main/README.md",
+      "release_notes": "etaHEN 2.5B 14.x experimental payload This separate unofficial community payload integrates the merged 14.00/14.10 contribution from ZigZagBoi1. It accepts only 14.00 and 14.10 and uses the same offsets for both. The contributor reports a 14.x stack working on hardware; the main…"
+    },
+    {
       "id": "exfat2ampr",
       "name": "exfat2ampr",
       "filename": "exfat2ampr.elf",
