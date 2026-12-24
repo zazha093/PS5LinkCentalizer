@@ -349,17 +349,17 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.17.1.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.1/PS5_Cooling_System_Center_v2.17.1.elf",
-      "version": "v2.17.1",
+      "filename": "PS5_Cooling_System_Center_v2.17.3.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.3/PS5_Cooling_System_Center_v2.17.3.elf",
+      "version": "v2.17.3",
       "last_update": "2026-12-24",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "category": "Homebrew",
-      "checksum": "bfd8126a4b215136d3d9455529e1a40581daf345b02c1e6004919fa5f8a5d760",
+      "checksum": "3b7b6d171885296fab5e08abd5ecfe6294f521956683fdd27fca09aeaea3e64b",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "details_url": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/README.md",
-      "release_notes": "Highlights APR-EMU and PlayGo files work again for game folders that have a backport folder. The app refused to change them until now. Works with ShadowMountPlus 1.7beta14a, which has a new rule for backport folders. Improvements ShadowMountPlus 1.7beta14a: from 1.7beta14 on, th…"
+      "release_notes": "Highlights Dumps of PS4 games: two bugs with trophy files fixed. A package that another program built from such a dump could fail to start (\"The data is corrupted\"). Fixes PS4 games with several trophy lists: the dump always added a file trophy00.trp, also when the game has its…"
     },
     {
       "id": "ps5-game-compressor",
@@ -619,17 +619,17 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.0.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/ps5upload-14.0.0.elf",
-      "version": "v14.0.0",
+      "filename": "ps5upload-14.0.1.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.1/ps5upload-14.0.1.elf",
+      "version": "v14.0.1",
       "last_update": "2026-12-24",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "category": "PC Tool",
-      "checksum": "7e4d2c5f35ce043d664580af557448ed857df629391e475b083be454f498d0e0",
+      "checksum": "25f2c252198eebcd713c2d23c0a9b4ae771e9567c79091ff0fa9872d0fdb5a28",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/README.md",
-      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-14.0.0-win-x64-setup.exe (ARM PCs: PS5Upload-14.0.0-win-arm64-setup.exe; to run without installing: PS5Upload-14.0.0-win-x64.zip) | | Mac | PS5Upload-14.0.0-mac-arm64.dmg (Apple Silicon) or PS5Upload-14…"
+      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-14.0.1-win-x64-setup.exe (ARM PCs: PS5Upload-14.0.1-win-arm64-setup.exe; to run without installing: PS5Upload-14.0.1-win-x64.zip) | | Mac | PS5Upload-14.0.1-mac-arm64.dmg (Apple Silicon) or PS5Upload-14…"
     },
     {
       "id": "recompstore",
