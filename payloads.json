@@ -349,17 +349,17 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.16.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.16.0/PS5_Cooling_System_Center_v2.16.0.elf",
-      "version": "v2.16.0",
-      "last_update": "2026-12-23",
+      "filename": "PS5_Cooling_System_Center_v2.17.1.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.1/PS5_Cooling_System_Center_v2.17.1.elf",
+      "version": "v2.17.1",
+      "last_update": "2026-12-24",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "category": "Homebrew",
-      "checksum": "cca44c702dcf94423e9c4f6e4c3b6362f609ab67e6210189c31568713dcdb139",
+      "checksum": "bfd8126a4b215136d3d9455529e1a40581daf345b02c1e6004919fa5f8a5d760",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "details_url": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/README.md",
-      "release_notes": "Highlights A much bigger file manager: bookmarks, typed paths, picture zoom, downloading a selection, the largest files, starting payloads and installing packages from any folder, ZIP and 7z, and network shares (SMB, FTP, WebDAV). A simpler saves page: four tiles – back up now,…"
+      "release_notes": "Highlights APR-EMU and PlayGo files work again for game folders that have a backport folder. The app refused to change them until now. Works with ShadowMountPlus 1.7beta14a, which has a new rule for backport folders. Improvements ShadowMountPlus 1.7beta14a: from 1.7beta14 on, th…"
     },
     {
       "id": "ps5-game-compressor",
@@ -619,17 +619,17 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.56.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/ps5upload-13.1.56.elf",
-      "version": "v13.1.56",
+      "filename": "ps5upload-13.1.57.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/ps5upload-13.1.57.elf",
+      "version": "v13.1.57",
       "last_update": "2026-12-23",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "category": "PC Tool",
-      "checksum": "5ae0d798f855227233213d6eade4592f2c466d2173e7b0fcc07e877fd88255e7",
+      "checksum": "3ff70cc14447542f430a250957e1c77ab31db2363c101b401a54271ad8801784",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/README.md",
-      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.1.56-win-x64-setup.exe (ARM PCs: PS5Upload-13.1.56-win-arm64-setup.exe; to run without installing: PS5Upload-13.1.56-win-x64.zip) | | Mac | PS5Upload-13.1.56-mac-arm64.dmg (Apple Silicon) or PS5Uploa…"
+      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-13.1.57-win-x64-setup.exe (ARM PCs: PS5Upload-13.1.57-win-arm64-setup.exe; to run without installing: PS5Upload-13.1.57-win-x64.zip) | | Mac | PS5Upload-13.1.57-mac-arm64.dmg (Apple Silicon) or PS5Uploa…"
     },
     {
       "id": "recompstore",
@@ -645,6 +645,21 @@
       "source": "https://github.com/elripalda/RecompStore/releases",
       "details_url": "https://raw.githubusercontent.com/elripalda/RecompStore/main/README.md",
       "release_notes": "RecompStore has been redrawn from top to bottom. It now looks and moves like RecompLauncher's Big Picture, games have real cover art, downloads are much faster, and there are more than 440 games, emulators, apps and tools to pick from. A new look Every screen is new. Home, Catal…"
+    },
+    {
+      "id": "shadowmountplus-beta",
+      "name": "ShadowMountPlus (beta)",
+      "filename": "shadowmountplus.elf",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf",
+      "version": "1.17beta13b",
+      "last_update": "2026-12-23",
+      "description": "Automated background auto-mounter payload for jailbroken PS5 consoles. Detects, mounts, and installs game backups from internal or external storage, with support for UFS, exFAT, PFS, and nested compressed PFS containers.",
+      "category": "Payload",
+      "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
+      "author": "drakmor",
+      "source": "https://github.com/drakmor/ShadowMountPlus/releases",
+      "details_url": "https://raw.githubusercontent.com/drakmor/ShadowMountPlus/1.7/README.md",
+      "release_notes": "Testkit/Devkit detection Full Changelog: https://github.com/drakmor/ShadowMountPlus/compare/1.7beta13a...1.17beta13b"
     },
     {
       "id": "vlc",
