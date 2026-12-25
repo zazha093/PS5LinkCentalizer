@@ -349,17 +349,17 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.17.3.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.3/PS5_Cooling_System_Center_v2.17.3.elf",
-      "version": "v2.17.3",
-      "last_update": "2026-12-24",
+      "filename": "PS5_Cooling_System_Center_v2.17.4.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/PS5_Cooling_System_Center_v2.17.4.elf",
+      "version": "v2.17.4",
+      "last_update": "2026-12-25",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "category": "Homebrew",
-      "checksum": "3b7b6d171885296fab5e08abd5ecfe6294f521956683fdd27fca09aeaea3e64b",
+      "checksum": "4904b7285d538f49f458cb71327423f0141be769f4bc3e2b7ea09cf2a55ebaf3",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "details_url": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/README.md",
-      "release_notes": "Highlights Dumps of PS4 games: two bugs with trophy files fixed. A package that another program built from such a dump could fail to start (\"The data is corrupted\"). Fixes PS4 games with several trophy lists: the dump always added a file trophy00.trp, also when the game has its…"
+      "release_notes": "Highlights Tested by a user on firmware 14.23 and 14.42: the app, the fullscreen tile, the sensors and the web page start on both. Fixes Log in one time zone: the first lines of every start stood in UTC in app.log, the rest in local time, so an hour seemed to be missing. Now the…"
     },
     {
       "id": "ps5-game-compressor",
@@ -619,17 +619,17 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.3.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/ps5upload-14.0.3.elf",
-      "version": "v14.0.3",
+      "filename": "ps5upload-14.0.4.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/ps5upload-14.0.4.elf",
+      "version": "v14.0.4",
       "last_update": "2026-12-25",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "category": "PC Tool",
-      "checksum": "1f6d1dfd397e630b9cd92cd0bccad23bac290b509482651b93f513bf435871ee",
+      "checksum": "33ee581e70d5c66420b87cdd4cd9a20df0e2a7106e25e5201e390e0bd0047c27",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/README.md",
-      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-14.0.3-win-x64-setup.exe (ARM PCs: PS5Upload-14.0.3-win-arm64-setup.exe; to run without installing: PS5Upload-14.0.3-win-x64.zip) | | Mac | PS5Upload-14.0.3-mac-arm64.dmg (Apple Silicon) or PS5Upload-14…"
+      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-14.0.4-win-x64-setup.exe (ARM PCs: PS5Upload-14.0.4-win-arm64-setup.exe; to run without installing: PS5Upload-14.0.4-win-x64.zip) | | Mac | PS5Upload-14.0.4-mac-arm64.dmg (Apple Silicon) or PS5Upload-14…"
     },
     {
       "id": "recompstore",
