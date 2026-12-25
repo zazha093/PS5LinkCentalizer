@@ -619,17 +619,17 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.2.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf",
-      "version": "v14.0.2",
-      "last_update": "2026-12-24",
+      "filename": "ps5upload-14.0.3.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/ps5upload-14.0.3.elf",
+      "version": "v14.0.3",
+      "last_update": "2026-12-25",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "category": "PC Tool",
-      "checksum": "4af4aea29b8d954b2c0244ba437ecb967dddf89c42184b4bae6b94ebe74a6ef2",
+      "checksum": "1f6d1dfd397e630b9cd92cd0bccad23bac290b509482651b93f513bf435871ee",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/README.md",
-      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-14.0.2-win-x64-setup.exe (ARM PCs: PS5Upload-14.0.2-win-arm64-setup.exe; to run without installing: PS5Upload-14.0.2-win-x64.zip) | | Mac | PS5Upload-14.0.2-mac-arm64.dmg (Apple Silicon) or PS5Upload-14…"
+      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-14.0.3-win-x64-setup.exe (ARM PCs: PS5Upload-14.0.3-win-arm64-setup.exe; to run without installing: PS5Upload-14.0.3-win-x64.zip) | | Mac | PS5Upload-14.0.3-mac-arm64.dmg (Apple Silicon) or PS5Upload-14…"
     },
     {
       "id": "recompstore",
