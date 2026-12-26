@@ -182,21 +182,6 @@
       "release_notes": "Download PoorDS4-v0.3.0.zip for the controller bridge, status and stop helpers, guides and checksums. What's new since v0.2.0 PS5 menus. Browse Control Center or Home without controlling your game. Release held buttons and center the sticks before returning to pla…"
     },
     {
-      "id": "poords4-poords4-beta",
-      "name": "PoorDS4 · PoorDS4 (beta)",
-      "filename": "PoorDS4.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.4/PoorDS4.elf",
-      "version": "v0.3.1-beta.4",
-      "last_update": "2026-12-26",
-      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
-      "category": "Payload",
-      "checksum": "96a71fca6727bab691b8dddbf01a4cc3fabb2d53c772c6e8fb50a8e2667a0e27",
-      "author": "ItsBlurf",
-      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
-      "details_url": "https://raw.githubusercontent.com/ItsBlurf/PoorDS4/main/README.md",
-      "release_notes": "On PS5 firmware 14.x, PoorDS4 now retries sooner if it can’t tell which game is open. We still need players on 14.x to confirm it works. Please don’t update your console just to test this beta. How to test Extract PoorDS4-v0.3.1-beta.4.zip. If PoorDS4 is ru…"
-    },
-    {
       "id": "poords4-poords4-status",
       "name": "PoorDS4 · PoorDS4-status",
       "filename": "PoorDS4-status.elf",
@@ -210,21 +195,6 @@
       "source": "https://github.com/ItsBlurf/PoorDS4/releases",
       "details_url": "https://raw.githubusercontent.com/ItsBlurf/PoorDS4/main/README.md",
       "release_notes": "Download PoorDS4-v0.3.0.zip for the controller bridge, status and stop helpers, guides and checksums. What's new since v0.2.0 PS5 menus. Browse Control Center or Home without controlling your game. Release held buttons and center the sticks before returning to pla…"
-    },
-    {
-      "id": "poords4-poords4-status-beta",
-      "name": "PoorDS4 · PoorDS4-status (beta)",
-      "filename": "PoorDS4-status.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.4/PoorDS4-status.elf",
-      "version": "v0.3.1-beta.4",
-      "last_update": "2026-12-26",
-      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
-      "category": "Payload",
-      "checksum": "d2517051f0c742bb8da617ce7b9d7b35219483fba3ff342fc37c287cb84361e0",
-      "author": "ItsBlurf",
-      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
-      "details_url": "https://raw.githubusercontent.com/ItsBlurf/PoorDS4/main/README.md",
-      "release_notes": "On PS5 firmware 14.x, PoorDS4 now retries sooner if it can’t tell which game is open. We still need players on 14.x to confirm it works. Please don’t update your console just to test this beta. How to test Extract PoorDS4-v0.3.1-beta.4.zip. If PoorDS4 is ru…"
     },
     {
       "id": "poords4-poords4-stop",
@@ -242,19 +212,19 @@
       "release_notes": "Download PoorDS4-v0.3.0.zip for the controller bridge, status and stop helpers, guides and checksums. What's new since v0.2.0 PS5 menus. Browse Control Center or Home without controlling your game. Release held buttons and center the sticks before returning to pla…"
     },
     {
-      "id": "poords4-poords4-stop-beta",
-      "name": "PoorDS4 · PoorDS4-stop (beta)",
-      "filename": "PoorDS4-stop.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.4/PoorDS4-stop.elf",
-      "version": "v0.3.1-beta.4",
+      "id": "poords4-beta",
+      "name": "PoorDS4 (beta)",
+      "filename": "PoorDS4.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.6/PoorDS4.elf",
+      "version": "v0.3.1-beta.6",
       "last_update": "2026-12-26",
       "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
       "category": "Payload",
-      "checksum": "dae47fcccedc9498b6080c4cb1d5960f4e7a972a0da1caa848cb98433372ec08",
+      "checksum": "56ea9425c8c23f1a5f72b6b93522150c755b50bb899e73f7cc85e3c4d65026c0",
       "author": "ItsBlurf",
       "source": "https://github.com/ItsBlurf/PoorDS4/releases",
       "details_url": "https://raw.githubusercontent.com/ItsBlurf/PoorDS4/main/README.md",
-      "release_notes": "On PS5 firmware 14.x, PoorDS4 now retries sooner if it can’t tell which game is open. We still need players on 14.x to confirm it works. Please don’t update your console just to test this beta. How to test Extract PoorDS4-v0.3.1-beta.4.zip. If PoorDS4 is ru…"
+      "release_notes": "Download PoorDS4.elf This one file includes the controller bridge and dashboard. Connect your DS4 and choose your PS5 profile. Send PoorDS4.elf to your ELF loader once. Open a game and try the D-pad, left stick and X button. Upgrading? Save and close your g…"
     },
     {
       "id": "prosperomgr",
@@ -680,16 +650,16 @@
       "id": "recompstore",
       "name": "RecompStore",
       "filename": "RecompStore-Installer.elf",
-      "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.1/RecompStore-Installer.elf",
-      "version": "v4.0.1",
+      "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.2/RecompStore-Installer.elf",
+      "version": "v4.0.2",
       "last_update": "2026-12-26",
       "description": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.",
       "category": "Payload",
-      "checksum": "d08a3375eff2996525dc0ab89a21bee605d479c640d9a3780998a91d995c9a09",
+      "checksum": "51e4b18cd0f1de0cb9466484c1254b73b4070dca1866a7e36338632ddf006756",
       "author": "elripalda",
       "source": "https://github.com/elripalda/RecompStore/releases",
       "details_url": "https://raw.githubusercontent.com/elripalda/RecompStore/main/README.md",
-      "release_notes": "RecompStore now works on PS5 firmware 14.00 to 14.42. The installer starts on 14.xx. Before, sending it did nothing: no message and no app. Installing games, game setup, opening games, sending files from your phone and store updates use the same fix. On 14.xx and already have 4.…"
+      "release_notes": "RecompStore now loads each game's backdrop when you get to it, instead of all of them the first time you open the store. A much smaller first start. A new install downloads about 100 MB less. Icons, covers and logos still load right away, so every screen looks the same. Pictures…"
     },
     {
       "id": "shadowmountplus-beta",
