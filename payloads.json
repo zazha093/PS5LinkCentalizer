@@ -182,6 +182,21 @@
       "release_notes": "Download PoorDS4-v0.3.0.zip for the controller bridge, status and stop helpers, guides and checksums. What's new since v0.2.0 PS5 menus. Browse Control Center or Home without controlling your game. Release held buttons and center the sticks before returning to pla…"
     },
     {
+      "id": "poords4-poords4-beta",
+      "name": "PoorDS4 · PoorDS4 (beta)",
+      "filename": "PoorDS4.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.1/PoorDS4.elf",
+      "version": "v0.3.1-beta.1",
+      "last_update": "2026-12-26",
+      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
+      "category": "Payload",
+      "checksum": "10861109e77b6a97c7b47c8dc19a6ccaa179f2bc0cda955d51a146b60b9dda76",
+      "author": "ItsBlurf",
+      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
+      "details_url": "https://raw.githubusercontent.com/ItsBlurf/PoorDS4/main/README.md",
+      "release_notes": "PoorDS4 now recognizes seven more PS5 firmware versions at startup. Try this beta if you get no startup notification on 14.x. If v0.3.0 works for you, you can stay on it. Changes since v0.3.0 The bridge, status helper and stop helper now recognize 14.00, 14…"
+    },
+    {
       "id": "poords4-poords4-status",
       "name": "PoorDS4 · PoorDS4-status",
       "filename": "PoorDS4-status.elf",
@@ -197,6 +212,21 @@
       "release_notes": "Download PoorDS4-v0.3.0.zip for the controller bridge, status and stop helpers, guides and checksums. What's new since v0.2.0 PS5 menus. Browse Control Center or Home without controlling your game. Release held buttons and center the sticks before returning to pla…"
     },
     {
+      "id": "poords4-poords4-status-beta",
+      "name": "PoorDS4 · PoorDS4-status (beta)",
+      "filename": "PoorDS4-status.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.1/PoorDS4-status.elf",
+      "version": "v0.3.1-beta.1",
+      "last_update": "2026-12-26",
+      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
+      "category": "Payload",
+      "checksum": "f999bb33c96bc7fe80eb2e20baff9489e6dea1b425990d5547aabf17eacba204",
+      "author": "ItsBlurf",
+      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
+      "details_url": "https://raw.githubusercontent.com/ItsBlurf/PoorDS4/main/README.md",
+      "release_notes": "PoorDS4 now recognizes seven more PS5 firmware versions at startup. Try this beta if you get no startup notification on 14.x. If v0.3.0 works for you, you can stay on it. Changes since v0.3.0 The bridge, status helper and stop helper now recognize 14.00, 14…"
+    },
+    {
       "id": "poords4-poords4-stop",
       "name": "PoorDS4 · PoorDS4-stop",
       "filename": "PoorDS4-stop.elf",
@@ -210,6 +240,21 @@
       "source": "https://github.com/ItsBlurf/PoorDS4/releases",
       "details_url": "https://raw.githubusercontent.com/ItsBlurf/PoorDS4/main/README.md",
       "release_notes": "Download PoorDS4-v0.3.0.zip for the controller bridge, status and stop helpers, guides and checksums. What's new since v0.2.0 PS5 menus. Browse Control Center or Home without controlling your game. Release held buttons and center the sticks before returning to pla…"
+    },
+    {
+      "id": "poords4-poords4-stop-beta",
+      "name": "PoorDS4 · PoorDS4-stop (beta)",
+      "filename": "PoorDS4-stop.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.1/PoorDS4-stop.elf",
+      "version": "v0.3.1-beta.1",
+      "last_update": "2026-12-26",
+      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
+      "category": "Payload",
+      "checksum": "dae47fcccedc9498b6080c4cb1d5960f4e7a972a0da1caa848cb98433372ec08",
+      "author": "ItsBlurf",
+      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
+      "details_url": "https://raw.githubusercontent.com/ItsBlurf/PoorDS4/main/README.md",
+      "release_notes": "PoorDS4 now recognizes seven more PS5 firmware versions at startup. Try this beta if you get no startup notification on 14.x. If v0.3.0 works for you, you can stay on it. Changes since v0.3.0 The bridge, status helper and stop helper now recognize 14.00, 14…"
     },
     {
       "id": "prosperomgr",
@@ -349,17 +394,17 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.17.4.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/PS5_Cooling_System_Center_v2.17.4.elf",
-      "version": "v2.17.4",
-      "last_update": "2026-12-25",
+      "filename": "PS5_Cooling_System_Center_v2.17.5.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.5/PS5_Cooling_System_Center_v2.17.5.elf",
+      "version": "v2.17.5",
+      "last_update": "2026-12-26",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "category": "Homebrew",
-      "checksum": "4904b7285d538f49f458cb71327423f0141be769f4bc3e2b7ea09cf2a55ebaf3",
+      "checksum": "b0013cf1623edf717b60ceda86843268a5b570c2a84f39d088d08663c76d46af",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "details_url": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/README.md",
-      "release_notes": "Highlights Tested by a user on firmware 14.23 and 14.42: the app, the fullscreen tile, the sensors and the web page start on both. Fixes Log in one time zone: the first lines of every start stood in UTC in app.log, the rest in local time, so an hour seemed to be missing. Now the…"
+      "release_notes": "Highlights PS4 games with unsigned program files start after converting: the app now signs these files itself when it builds a PS4 package or an image. Kraken Mount 0.6.3 and LZ4 1.12.0 are built in. Fixes Converting PS4 games: some PS4 dumps contain plain, unsigned program file…"
     },
     {
       "id": "ps5-game-compressor",
@@ -619,17 +664,17 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.4.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/ps5upload-14.0.4.elf",
-      "version": "v14.0.4",
+      "filename": "ps5upload-14.0.5.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.5/ps5upload-14.0.5.elf",
+      "version": "v14.0.5",
       "last_update": "2026-12-25",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "category": "PC Tool",
-      "checksum": "33ee581e70d5c66420b87cdd4cd9a20df0e2a7106e25e5201e390e0bd0047c27",
+      "checksum": "6cd1948e22776f1eae39939cefc58c217b996e236a5920b43f3dd1a6c2576af2",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/README.md",
-      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-14.0.4-win-x64-setup.exe (ARM PCs: PS5Upload-14.0.4-win-arm64-setup.exe; to run without installing: PS5Upload-14.0.4-win-x64.zip) | | Mac | PS5Upload-14.0.4-mac-arm64.dmg (Apple Silicon) or PS5Upload-14…"
+      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-14.0.5-win-x64-setup.exe (ARM PCs: PS5Upload-14.0.5-win-arm64-setup.exe; to run without installing: PS5Upload-14.0.5-win-x64.zip) | | Mac | PS5Upload-14.0.5-mac-arm64.dmg (Apple Silicon) or PS5Upload-14…"
     },
     {
       "id": "recompstore",
