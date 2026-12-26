@@ -185,16 +185,16 @@
       "id": "poords4-poords4-beta",
       "name": "PoorDS4 · PoorDS4 (beta)",
       "filename": "PoorDS4.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.1/PoorDS4.elf",
-      "version": "v0.3.1-beta.1",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4.elf",
+      "version": "v0.3.1-beta.2",
       "last_update": "2026-12-26",
       "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
       "category": "Payload",
-      "checksum": "10861109e77b6a97c7b47c8dc19a6ccaa179f2bc0cda955d51a146b60b9dda76",
+      "checksum": "16d928f99d5912fa50c22a944a49f882da084fae09299297b30892001b903ed6",
       "author": "ItsBlurf",
       "source": "https://github.com/ItsBlurf/PoorDS4/releases",
       "details_url": "https://raw.githubusercontent.com/ItsBlurf/PoorDS4/main/README.md",
-      "release_notes": "PoorDS4 now recognizes seven more PS5 firmware versions at startup. Try this beta if you get no startup notification on 14.x. If v0.3.0 works for you, you can stay on it. Changes since v0.3.0 The bridge, status helper and stop helper now recognize 14.00, 14…"
+      "release_notes": "Help us get DS4 input working on PS5 firmware 14.x. Beta 2 adds one file you can share while a game is ignoring the controller. It shows whether PoorDS4 detected the DS4, is waiting for the game or has an active connection. Gameplay on 14.x is still unconfi…"
     },
     {
       "id": "poords4-poords4-status",
@@ -215,16 +215,16 @@
       "id": "poords4-poords4-status-beta",
       "name": "PoorDS4 · PoorDS4-status (beta)",
       "filename": "PoorDS4-status.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.1/PoorDS4-status.elf",
-      "version": "v0.3.1-beta.1",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-status.elf",
+      "version": "v0.3.1-beta.2",
       "last_update": "2026-12-26",
       "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
       "category": "Payload",
-      "checksum": "f999bb33c96bc7fe80eb2e20baff9489e6dea1b425990d5547aabf17eacba204",
+      "checksum": "1231a5bb9f61bbe745677c0264e621bea5ee4a0b210892513dbd6e6ef0b73172",
       "author": "ItsBlurf",
       "source": "https://github.com/ItsBlurf/PoorDS4/releases",
       "details_url": "https://raw.githubusercontent.com/ItsBlurf/PoorDS4/main/README.md",
-      "release_notes": "PoorDS4 now recognizes seven more PS5 firmware versions at startup. Try this beta if you get no startup notification on 14.x. If v0.3.0 works for you, you can stay on it. Changes since v0.3.0 The bridge, status helper and stop helper now recognize 14.00, 14…"
+      "release_notes": "Help us get DS4 input working on PS5 firmware 14.x. Beta 2 adds one file you can share while a game is ignoring the controller. It shows whether PoorDS4 detected the DS4, is waiting for the game or has an active connection. Gameplay on 14.x is still unconfi…"
     },
     {
       "id": "poords4-poords4-stop",
@@ -245,8 +245,8 @@
       "id": "poords4-poords4-stop-beta",
       "name": "PoorDS4 · PoorDS4-stop (beta)",
       "filename": "PoorDS4-stop.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.1/PoorDS4-stop.elf",
-      "version": "v0.3.1-beta.1",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-stop.elf",
+      "version": "v0.3.1-beta.2",
       "last_update": "2026-12-26",
       "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
       "category": "Payload",
@@ -254,7 +254,7 @@
       "author": "ItsBlurf",
       "source": "https://github.com/ItsBlurf/PoorDS4/releases",
       "details_url": "https://raw.githubusercontent.com/ItsBlurf/PoorDS4/main/README.md",
-      "release_notes": "PoorDS4 now recognizes seven more PS5 firmware versions at startup. Try this beta if you get no startup notification on 14.x. If v0.3.0 works for you, you can stay on it. Changes since v0.3.0 The bridge, status helper and stop helper now recognize 14.00, 14…"
+      "release_notes": "Help us get DS4 input working on PS5 firmware 14.x. Beta 2 adds one file you can share while a game is ignoring the controller. It shows whether PoorDS4 detected the DS4, is waiting for the game or has an active connection. Gameplay on 14.x is still unconfi…"
     },
     {
       "id": "prosperomgr",
@@ -664,17 +664,17 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.5.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.5/ps5upload-14.0.5.elf",
-      "version": "v14.0.5",
-      "last_update": "2026-12-25",
+      "filename": "ps5upload-14.0.7.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.7/ps5upload-14.0.7.elf",
+      "version": "v14.0.7",
+      "last_update": "2026-12-26",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "category": "PC Tool",
-      "checksum": "6cd1948e22776f1eae39939cefc58c217b996e236a5920b43f3dd1a6c2576af2",
+      "checksum": "183ecf3fb89481e7515df7091484167c2154007043b1bac59e4f1faae41f2038",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/README.md",
-      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-14.0.5-win-x64-setup.exe (ARM PCs: PS5Upload-14.0.5-win-arm64-setup.exe; to run without installing: PS5Upload-14.0.5-win-x64.zip) | | Mac | PS5Upload-14.0.5-mac-arm64.dmg (Apple Silicon) or PS5Upload-14…"
+      "release_notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-14.0.7-win-x64-setup.exe (ARM PCs: PS5Upload-14.0.7-win-arm64-setup.exe; to run without installing: PS5Upload-14.0.7-win-x64.zip) | | Mac | PS5Upload-14.0.7-mac-arm64.dmg (Apple Silicon) or PS5Upload-14…"
     },
     {
       "id": "recompstore",
