@@ -5,16 +5,16 @@
       "id": "cheatrunner",
       "name": "CheatRunner",
       "filename": "CheatRunner.elf",
-      "url": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.1/CheatRunner.elf",
-      "version": "v0.18.1",
-      "last_update": "2026-11-03",
+      "url": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.2/CheatRunner.elf",
+      "version": "v0.18.2",
+      "last_update": "2026-12-27",
       "description": "A web-based Cheats & Patches for PS5!",
       "category": "Cheats",
-      "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
+      "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3",
       "author": "notmaj0r",
       "source": "https://github.com/notmaj0r/CheatRunner/releases",
       "details_url": "https://raw.githubusercontent.com/notmaj0r/CheatRunner/main/README.md",
-      "release_notes": "CheatRunner v0.18.1 See the full changelog here: Changelog ⚠️ Before updating to a new CheatRunner version, please follow these steps: Updating CheatRunner Special Thanks: 💖 Supporters — those who supported the project through Ko-Fi, Buy Me a Coffee, or PIX. • Vinas • Someone •…"
+      "release_notes": "CheatRunner v0.18.2 A compatibility update: CheatRunner is now built with the latest PS5 Payload SDK, adding support up to firmware 14.42. See the full changelog here: Changelog If you encounter any issues, please report them through GitHub or in our Discord server! --- ✨ Highli…"
     },
     {
       "id": "etahen-11.00-13.60",
@@ -230,16 +230,16 @@
       "id": "prosperomgr",
       "name": "ProsperoMgr",
       "filename": "ProsperoMgr.elf",
-      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
-      "version": "v1.2.1",
-      "last_update": "2026-11-15",
+      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.2/ProsperoMgr.elf",
+      "version": "v1.2.2",
+      "last_update": "2026-12-27",
       "description": "All-In-One manager for your PS5!",
       "category": "Homebrew",
-      "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
+      "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
       "author": "notmaj0r",
       "source": "https://github.com/notmaj0r/ProsperoMgr/releases",
       "details_url": "https://raw.githubusercontent.com/notmaj0r/ProsperoMgr/main/README.md",
-      "release_notes": "Prospero Manager v1.2.1 A polish update on top of v1.2: logos for payloads and repositories, a clearer and safer PKG install, games recognised by what is inside their folder, and better behaviour when the network changes or goes away. See the full changelog here: Changelog If yo…"
+      "release_notes": "Prospero Manager v1.2.2 A compatibility update: Prospero Manager is now built with the latest PS5 Payload SDK, adding support up to firmware 14.42. See the full changelog here: Changelog If you encounter any issues, please report them through GitHub or in our Discord server! ---…"
     },
     {
       "id": "prosperoplayer",
