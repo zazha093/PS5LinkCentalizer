@@ -137,19 +137,19 @@
       "release_notes": "FW PS5 1.00-14.42, PS4 1.00-14.04"
     },
     {
-      "id": "onionhen-beta",
-      "name": "onionHEN (beta)",
+      "id": "onionhen",
+      "name": "onionHEN",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
-      "version": "v1.0.0-beta9",
-      "last_update": "2026-12-17",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.1.0/OnionHEN.elf",
+      "version": "v1.1.0",
+      "last_update": "2026-12-29",
       "description": "Yet another toolbox for jailbroken PS5",
       "category": "HEN",
-      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
+      "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67",
       "author": "aydencharles",
       "source": "https://github.com/aydencharles/onionHEN/releases",
       "details_url": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/README.md",
-      "release_notes": "OnionHEN is a homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN. It prepares the system, adds a Toolbox to Settings and the home screen, and brings cheats, XML game patches, an in-game overlay, payload management, and plugin support.…"
+      "release_notes": "The OnionHEN Toolbox now works on more PS5 firmware versions, up to and including 14.42. You can open it from the home screen or Settings. We also fixed a bug in beta10 that prevented some game patches from working. Upgrading from beta10? Your settings, saved che…"
     },
     {
       "id": "orbit-store-ps5",
@@ -482,6 +482,21 @@
       "release_notes": "Custom home-screen themes for jailbroken PS5 consoles on firmware 13.60 and below, and now an app on the console to choose them with the controller. Runs as an etaHEN plugin or on its own from any ELF loader. Tested on firmware 13.42, with etaHEN 2.5B (unified build) and from PS…"
     },
     {
+      "id": "ps5-theme-ps5-theme-beta",
+      "name": "ps5-theme · ps5-theme (beta)",
+      "filename": "ps5-theme.elf",
+      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/ps5-theme.elf",
+      "version": "v2.25",
+      "last_update": "2026-12-29",
+      "description": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
+      "category": "Customization",
+      "checksum": "8780699d6b8c1b79a727e42b2bdff201861fb5f6277e4619fcd3f1e906d58c61",
+      "author": "Blaze414",
+      "source": "https://github.com/Blaze414/ps5-theme/releases",
+      "details_url": "https://raw.githubusercontent.com/Blaze414/ps5-theme/main/README.md",
+      "release_notes": "This is a pre-release: a test version. Consoles on 2.05 aren't offered it, and PS5 Payload Manager doesn't list it. If you want the settled one, use 2.05. Custom home-screen themes for jailbroken PS5 consoles on firmware 13.60 and below. Tested on one console, on firmware 13.42.…"
+    },
+    {
       "id": "ps5-theme-ps5-theme-stop",
       "name": "ps5-theme · ps5-theme-stop",
       "filename": "ps5-theme-stop.elf",
@@ -495,6 +510,21 @@
       "source": "https://github.com/Blaze414/ps5-theme/releases",
       "details_url": "https://raw.githubusercontent.com/Blaze414/ps5-theme/main/README.md",
       "release_notes": "Custom home-screen themes for jailbroken PS5 consoles on firmware 13.60 and below, and now an app on the console to choose them with the controller. Runs as an etaHEN plugin or on its own from any ELF loader. Tested on firmware 13.42, with etaHEN 2.5B (unified build) and from PS…"
+    },
+    {
+      "id": "ps5-theme-ps5-theme-stop-beta",
+      "name": "ps5-theme · ps5-theme-stop (beta)",
+      "filename": "ps5-theme-stop.elf",
+      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/ps5-theme-stop.elf",
+      "version": "v2.25",
+      "last_update": "2026-12-29",
+      "description": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
+      "category": "Customization",
+      "checksum": "ae13bee324f14d155ed8f20b75af769ebb376a3a06073c591defef11402094c3",
+      "author": "Blaze414",
+      "source": "https://github.com/Blaze414/ps5-theme/releases",
+      "details_url": "https://raw.githubusercontent.com/Blaze414/ps5-theme/main/README.md",
+      "release_notes": "This is a pre-release: a test version. Consoles on 2.05 aren't offered it, and PS5 Payload Manager doesn't list it. If you want the settled one, use 2.05. Custom home-screen themes for jailbroken PS5 consoles on firmware 13.60 and below. Tested on one console, on firmware 13.42.…"
     },
     {
       "id": "ps5-web-file-manager",
