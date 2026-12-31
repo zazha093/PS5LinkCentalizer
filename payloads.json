@@ -379,17 +379,17 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.17.7.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/PS5_Cooling_System_Center_v2.17.7.elf",
-      "version": "v2.17.7",
-      "last_update": "2026-12-28",
+      "filename": "PS5_Cooling_System_Center_v2.17.8.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/PS5_Cooling_System_Center_v2.17.8.elf",
+      "version": "v2.17.8",
+      "last_update": "2026-12-31",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "category": "Homebrew",
-      "checksum": "346f4ee502cb86d7fb9f395813186649227e166b855b54689126976a0b4b9e60",
+      "checksum": "88252b2ea7780bc3548e4822ba0de54ef1876a64f6f7c7f3b5ac4ecf3983fa27",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "details_url": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/README.md",
-      "release_notes": "Highlights Dump Forge 0.7.3 and Kraken Mount 0.6.4 are built in, and the app now uses only these built-in versions. The convert job shows what Dump Forge has to say about the result, in the browser and in the fullscreen app. The exFAT image is now the recommended format when you…"
+      "release_notes": "Highlights The user ID next to each user of the saves: it is the name of the user's folder on the console, so you know the path when you back up by hand. Suggested by peppi01. Kraken Mount 0.6.5 is built in: it no longer writes to the drive while the console goes to rest, which…"
     },
     {
       "id": "ps5-game-compressor",
