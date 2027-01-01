@@ -11,7 +11,7 @@
       "date": "2026-03-31",
       "title": "",
       "assets": 5,
-      "downloads": 39356,
+      "downloads": 39429,
       "notes": "Special April 1st Release",
       "files": [],
       "zips": [
@@ -49,7 +49,7 @@
     "issues": 2,
     "homepage": "",
     "branch": "main",
-    "downloads": 43318,
+    "downloads": 43391,
     "install": null
   },
   {
@@ -64,7 +64,7 @@
       "date": "2026-12-29",
       "title": "OnionHEN v1.1.0",
       "assets": 1,
-      "downloads": 4364,
+      "downloads": 4724,
       "notes": "The OnionHEN Toolbox now works on more PS5 firmware versions, up to and including 14.42. You can open it from the home screen or Settings. We also fixed a bug in beta10 that prevented some game patches from working. Upgrading from beta10? Your settings, saved che…",
       "files": [
         {
@@ -78,7 +78,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 824,
+    "stars": 827,
     "archived": false,
     "language": "",
     "topics": [
@@ -94,7 +94,7 @@
     "issues": 13,
     "homepage": "",
     "branch": "main",
-    "downloads": 19004,
+    "downloads": 19383,
     "install": null
   },
   {
@@ -109,7 +109,7 @@
       "date": "2026-12-31",
       "title": "ProsperoLight 1.000.460",
       "assets": 4,
-      "downloads": 353,
+      "downloads": 531,
       "notes": "Upgrading from 1.000.440 Your saved PCs, pairings, settings and shortcuts carry over, and you do not need to change anything. Frame generation and Upscaling start Off, and Bitrate preset starts at Custom, which keeps your PyroWave bitrate. Streaming Experimental 4K upscaling (#1…",
       "files": [],
       "zips": [
@@ -133,7 +133,7 @@
     "issues": 7,
     "homepage": "https://discord.gg/NWA7dAsNDY",
     "branch": "main",
-    "downloads": 22589,
+    "downloads": 22767,
     "install": null
   },
   {
@@ -148,7 +148,7 @@
       "date": "2026-12-24",
       "title": "nanoDNS 0.4a",
       "assets": 2,
-      "downloads": 38394,
+      "downloads": 39460,
       "notes": "FW PS5 1.00-14.42, PS4 1.00-14.04",
       "files": [
         {
@@ -162,7 +162,7 @@
     },
     "pre": null,
     "updated": "2026-12-24",
-    "stars": 965,
+    "stars": 974,
     "archived": false,
     "language": "C",
     "topics": [],
@@ -171,7 +171,7 @@
     "issues": 11,
     "homepage": "",
     "branch": "main",
-    "downloads": 104180,
+    "downloads": 105287,
     "install": null
   },
   {
@@ -187,7 +187,7 @@
       "date": "2026-12-23",
       "title": "ShadowMountPlus 1.7beta13b",
       "assets": 2,
-      "downloads": 45016,
+      "downloads": 46564,
       "notes": "Testkit/Devkit detection Full Changelog: https://github.com/drakmor/ShadowMountPlus/compare/1.7beta13a...1.17beta13b",
       "files": [
         {
@@ -208,7 +208,7 @@
       ]
     },
     "updated": "2026-12-30",
-    "stars": 2096,
+    "stars": 2105,
     "archived": false,
     "language": "C",
     "topics": [],
@@ -217,7 +217,7 @@
     "issues": 35,
     "homepage": "https://discord.gg/x2Ppvzwjhm",
     "branch": "1.7",
-    "downloads": 388410,
+    "downloads": 390352,
     "install": null
   },
   {
@@ -232,7 +232,7 @@
       "date": "2026-09-20",
       "title": "Kstuff Lite 1.11 Beta",
       "assets": 1,
-      "downloads": 128290,
+      "downloads": 128425,
       "notes": "Supports Firmware 1.00-13.60 A huge thanks to @sleirsgoevy for the help and creating this project, and to @zecoxao, @flatz, @idlesauce, @buzzer-re, @Al-Azif, @drakmor and everyone else who contributed. Your work and support are greatly appreciated! 🔹 Chang…",
       "files": [
         {
@@ -246,7 +246,7 @@
     },
     "pre": null,
     "updated": "2026-10-20",
-    "stars": 1083,
+    "stars": 1084,
     "archived": false,
     "language": "C",
     "topics": [],
@@ -255,7 +255,7 @@
     "issues": 31,
     "homepage": "",
     "branch": "main",
-    "downloads": 256706,
+    "downloads": 256859,
     "install": null
   },
   {
@@ -270,7 +270,7 @@
       "date": "2026-10-03",
       "title": "PS5 App Dumper 2.00 Beta PS5 App Dumper 2.10 Beta",
       "assets": 3,
-      "downloads": 16186,
+      "downloads": 16302,
       "notes": "Highlights DLC Each title shows how many DLC are installed for it, with names and sizes Dump DLC on the running game dumps its DLC alone, next to a dump you made before, without copying the game again With several DLC you pick which ones; a picked DLC that is there already is re…",
       "files": [
         {
@@ -284,16 +284,16 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 269,
+    "stars": 271,
     "archived": false,
     "language": "C",
     "topics": [],
     "license": "",
     "forks": 50,
-    "issues": 14,
+    "issues": 15,
     "homepage": "",
     "branch": "main",
-    "downloads": 36520,
+    "downloads": 36642,
     "install": null
   },
   {
@@ -308,7 +308,7 @@
       "date": "2026-10-05",
       "title": "etaHEN 2.5B Unified r1 - PS5 11.00-13.60",
       "assets": 4,
-      "downloads": 10951,
+      "downloads": 10971,
       "notes": "etaHEN 2.5B Unified r1 — PS5 11.00–13.60 The multi-firmware line is now the main release. This unofficial etaHEN update combines the controller-input startup fix, a Toolbox card positioned to the left of PlayStation Store, system/game plugin improvements, and working PS4/PS5 FPS…",
       "files": [
         {
@@ -334,7 +334,7 @@
       "date": "2026-12-20",
       "title": "etaHEN 2.5B experimental - PS5 14.00/14.10",
       "assets": 4,
-      "downloads": 1099,
+      "downloads": 1115,
       "notes": "etaHEN 2.5B 14.x experimental payload This separate unofficial community payload integrates the merged 14.00/14.10 contribution from ZigZagBoi1. It accepts only 14.00 and 14.10 and uses the same offsets for both. The contributor reports a 14.x stack working on hardware; the main…",
       "files": [
         {
@@ -355,7 +355,7 @@
       ]
     },
     "updated": "2026-12-21",
-    "stars": 116,
+    "stars": 117,
     "archived": false,
     "language": "C",
     "topics": [
@@ -371,7 +371,7 @@
     "issues": 9,
     "homepage": "https://sniperscheats.lol/",
     "branch": "main",
-    "downloads": 30656,
+    "downloads": 30692,
     "install": null
   },
   {
@@ -386,7 +386,7 @@
       "date": "2026-12-28",
       "title": "",
       "assets": 1,
-      "downloads": 11306,
+      "downloads": 12406,
       "notes": "Changelog Rebuilt with latest SDK (FW 14.42 support) --- 📝 How to update You do not need to manually download or replace your original pldmgr.elf file. Simply install the update directly within the Payload Manager app (from the repository). The updated version will automaticall…",
       "files": [
         {
@@ -400,16 +400,16 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 1210,
+    "stars": 1215,
     "archived": false,
     "language": "C",
     "topics": [],
     "license": "GPL-3.0",
-    "forks": 115,
+    "forks": 117,
     "issues": 61,
     "homepage": "",
     "branch": "main",
-    "downloads": 248071,
+    "downloads": 249228,
     "install": null
   },
   {
@@ -424,7 +424,7 @@
       "date": "2026-12-28",
       "title": "",
       "assets": 1,
-      "downloads": 1769,
+      "downloads": 1919,
       "notes": "Rebuilt with latest SDK (FW 14.42 support) Full Changelog: https://github.com/itsPLK/ps5-pkg-manager/compare/v1.5.1...v1.5.2",
       "files": [
         {
@@ -447,7 +447,7 @@
     "issues": 13,
     "homepage": "",
     "branch": "main",
-    "downloads": 29919,
+    "downloads": 30071,
     "install": null
   },
   {
@@ -462,7 +462,7 @@
       "date": "2026-12-29",
       "title": "",
       "assets": 3,
-      "downloads": 13480,
+      "downloads": 14783,
       "notes": "Changed Faster ELF loading: Stage the ELF with bulk writes instead of per-word writes. Thanks to @rdmrocha. Dependencies Updated ps5-elfldr to v0.28.1. Updated ps5-unified-autoloader to v0.1.9, including Payload Manager v0.6.7. --- Downloads | Platform | File | |---|---| | PS5 (…",
       "files": [
         {
@@ -476,16 +476,16 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 2232,
+    "stars": 2237,
     "archived": false,
     "language": "JavaScript",
     "topics": [],
     "license": "GPL-3.0",
-    "forks": 252,
+    "forks": 251,
     "issues": 0,
     "homepage": "",
     "branch": "main",
-    "downloads": 644126,
+    "downloads": 645590,
     "install": null
   },
   {
@@ -500,7 +500,7 @@
       "date": "2026-08-21",
       "title": "Game Compressor 1.0.4",
       "assets": 1,
-      "downloads": 34582,
+      "downloads": 34649,
       "notes": "Game Compressor 1.0.4 adds a multilingual interface and improves compatibility with firmware 4.51, APR-EMU folder workflows, and ShadowMountPlus launch layouts. Compared against v1.0.3. Key Changes Added German, French, Arabic, Italian, Spanish, and Simplif…",
       "files": [
         {
@@ -523,7 +523,7 @@
     "issues": 37,
     "homepage": "",
     "branch": "main",
-    "downloads": 60118,
+    "downloads": 60191,
     "install": null
   },
   {
@@ -539,7 +539,7 @@
       "date": "2026-12-04",
       "title": "",
       "assets": 3,
-      "downloads": 61958,
+      "downloads": 62693,
       "notes": "Full Changelog: https://github.com/KytyPS5/KytyPS5/compare/KytyPS5-2026-11-30-86a5da1...KytyPS5-2026-12-04-d3e3251",
       "files": [],
       "zips": [
@@ -560,7 +560,7 @@
       ]
     },
     "updated": "2026-12-04",
-    "stars": 13205,
+    "stars": 13207,
     "archived": false,
     "language": "C++",
     "topics": [
@@ -572,11 +572,11 @@
       "ps5"
     ],
     "license": "GPL-2.0",
-    "forks": 1775,
-    "issues": 1322,
+    "forks": 1779,
+    "issues": 1321,
     "homepage": "",
     "branch": "main",
-    "downloads": 254343,
+    "downloads": 255120,
     "install": null
   },
   {
@@ -592,7 +592,7 @@
       "date": "2026-11-22",
       "title": "PS5_RetroArch-v4.7.0-beta-4",
       "assets": 2,
-      "downloads": 43305,
+      "downloads": 43872,
       "notes": "PS5RetroArch-v4.7.0-beta-4 Four fixes from your reports, and achievements now make a sound. PS5 RetroArch is a passion project, not a piracy project. It exists so you can play the games you own on the console you own. Piracy is not condoned. No games, BIOS files, console firmwar…",
       "files": [],
       "zips": [
@@ -606,7 +606,7 @@
       ]
     },
     "updated": "2026-11-22",
-    "stars": 496,
+    "stars": 498,
     "archived": false,
     "language": "C++",
     "topics": [
@@ -622,7 +622,7 @@
     "issues": 36,
     "homepage": "",
     "branch": "main",
-    "downloads": 140144,
+    "downloads": 140730,
     "install": null
   },
   {
@@ -657,7 +657,7 @@
       "date": "2026-12-27",
       "title": "",
       "assets": 1,
-      "downloads": 19630,
+      "downloads": 20489,
       "notes": "Prospero Manager v1.2.2 A compatibility update: Prospero Manager is now built with the latest PS5 Payload SDK, adding support up to firmware 14.42. See the full changelog here: Changelog If you encounter any issues, please report them through GitHub or in our Discord server! ---…",
       "files": [
         {
@@ -671,7 +671,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 505,
+    "stars": 507,
     "archived": false,
     "language": "C++",
     "topics": [],
@@ -680,7 +680,7 @@
     "issues": 16,
     "homepage": "",
     "branch": "main",
-    "downloads": 120152,
+    "downloads": 121032,
     "install": null
   },
   {
@@ -695,7 +695,7 @@
       "date": "2026-12-30",
       "title": "PS5 PKG Tool v1.3.2",
       "assets": 1,
-      "downloads": 1109,
+      "downloads": 1370,
       "notes": "PS5 PKG Tool 1.3.2 - 2026-12-31 Changes The Tasks progress bars no longer error when the details pane is squeezed very small. Concurrent package reads are thread-safe; background details loads and file reads no longer corrupt file-backed packages. Folders, dumps, packages and fi…",
       "files": [],
       "zips": [
@@ -719,7 +719,7 @@
     "issues": 3,
     "homepage": "",
     "branch": "main",
-    "downloads": 69013,
+    "downloads": 69278,
     "install": null
   },
   {
@@ -734,23 +734,23 @@
       "date": "2026-12-31",
       "title": "Pegasus DL+ 2.0.12",
       "assets": 4,
-      "downloads": 3077,
+      "downloads": 4537,
       "notes": "Store New Home page with new releases, top rated games, genres, popular games and hidden gems. All games keeps the full list, and you choose which one opens first. Sort by release date, date added, rating or name, and filter by genre and release date. Game pages show the rating,…",
       "files": [],
       "zips": []
     },
     "pre": null,
     "updated": "2026-12-31",
-    "stars": 645,
+    "stars": 651,
     "archived": false,
     "language": "Standard ML",
     "topics": [],
     "license": "GPL-3.0",
-    "forks": 35,
-    "issues": 27,
+    "forks": 36,
+    "issues": 25,
     "homepage": "",
     "branch": "main",
-    "downloads": 105850,
+    "downloads": 107394,
     "install": null
   },
   {
@@ -760,62 +760,62 @@
     "category": "PC Tool",
     "firmware": "",
     "stable": {
-      "tag": "v14.0.23",
-      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.23",
+      "tag": "v14.0.25",
+      "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.25",
       "date": "2027-01-01",
       "title": "",
       "assets": 37,
-      "downloads": 24786,
-      "notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-14.0.23-win-x64-setup.exe (ARM PCs: PS5Upload-14.0.23-win-arm64-setup.exe; to run without installing: PS5Upload-14.0.23-win-x64.zip) | | Mac | PS5Upload-14.0.23-mac-arm64.dmg (Apple Silicon) or PS5Uploa…",
+      "downloads": 21573,
+      "notes": "Which file do I download? | For | Download | |---|---| | Windows | PS5Upload-14.0.25-win-x64-setup.exe (ARM PCs: PS5Upload-14.0.25-win-arm64-setup.exe; to run without installing: PS5Upload-14.0.25-win-x64.zip) | | Mac | PS5Upload-14.0.25-mac-arm64.dmg (Apple Silicon) or PS5Uploa…",
       "files": [
         {
-          "name": "ps5upload-14.0.23.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/ps5upload-14.0.23.elf",
-          "size": 13068400,
-          "sha256": "2cc487c0492fe9c7d3a7ec2a248316f24e576c56d82c7159fcd8e1c21bcf0fae"
+          "name": "ps5upload-14.0.25.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/ps5upload-14.0.25.elf",
+          "size": 13138088,
+          "sha256": "a44529c230d455c837d1d706c5f3f2ea48ad5a2265906343bb185c9c41b9ec78"
         }
       ],
       "zips": [
         {
-          "name": "PS5Upload-Play-FAKE99261-14.0.23.zip",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/PS5Upload-Play-FAKE99261-14.0.23.zip",
-          "size": 19923335,
-          "sha256": "d4763bbd1a861635d7b3da0da0938b53a6a8377f012683d011fa0acb7b79d37f",
+          "name": "PS5Upload-Play-FAKE99261-14.0.25.zip",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/PS5Upload-Play-FAKE99261-14.0.25.zip",
+          "size": 19923325,
+          "sha256": "a2240cdcbfb634af94c382ee00439e121c06134638b1afdb1e0ec95ff4357499",
           "kind": "app"
         },
         {
-          "name": "PS5Upload-14.0.23-linux-arm64.zip",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/PS5Upload-14.0.23-linux-arm64.zip",
-          "size": 251126748,
-          "sha256": "090488061426f58ad54a68f8c00a82e370ec80d8c1566b7ce5a0e39a6c7695bc",
+          "name": "PS5Upload-14.0.25-linux-arm64.zip",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/PS5Upload-14.0.25-linux-arm64.zip",
+          "size": 251726545,
+          "sha256": "b76ddd69bb9c24e39a141fd4ffd61e7743af824dc67d18372bb88bf4aa689150",
           "kind": "other"
         },
         {
-          "name": "PS5Upload-14.0.23-linux-x64.zip",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/PS5Upload-14.0.23-linux-x64.zip",
-          "size": 257746766,
-          "sha256": "abf3789fdae88b8149b24a64fd43a47986de99c6532b814ddc2af3e223ad6152",
+          "name": "PS5Upload-14.0.25-linux-x64.zip",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/PS5Upload-14.0.25-linux-x64.zip",
+          "size": 258429508,
+          "sha256": "0799c0e758d3c688e18cf18449f32c60d9d5a25215b50fa084d90a040f886635",
           "kind": "other"
         },
         {
-          "name": "PS5Upload-14.0.23-win-arm64.zip",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/PS5Upload-14.0.23-win-arm64.zip",
-          "size": 96123228,
-          "sha256": "e711464dc5d6901cdc4280467b9cf6d1431bba8af88ba482fb080ad4caf64781",
+          "name": "PS5Upload-14.0.25-win-arm64.zip",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/PS5Upload-14.0.25-win-arm64.zip",
+          "size": 96784378,
+          "sha256": "9b8ccfbb5c97ce3578bb225ce6c0d53acdacd86ed8ecb2959e41bf7bb42b73f0",
           "kind": "other"
         },
         {
-          "name": "PS5Upload-14.0.23-win-x64.zip",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/PS5Upload-14.0.23-win-x64.zip",
-          "size": 99505560,
-          "sha256": "abb5d3b3d4b1848d985cbc9c18ecd9130af3c96217c1ccca0dd9d9a91abdd5a7",
+          "name": "PS5Upload-14.0.25-win-x64.zip",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/PS5Upload-14.0.25-win-x64.zip",
+          "size": 100216977,
+          "sha256": "f13ffae63f2c520a06d275bf00a0b1094de6c66fa38fb35d318bc04fd6d7015e",
           "kind": "other"
         }
       ]
     },
     "pre": null,
     "updated": "2027-01-01",
-    "stars": 2289,
+    "stars": 2300,
     "archived": false,
     "language": "TypeScript",
     "topics": [
@@ -827,11 +827,11 @@
       "homebrew"
     ],
     "license": "GPL-3.0",
-    "forks": 148,
-    "issues": 9,
+    "forks": 152,
+    "issues": 8,
     "homepage": "https://ps5upload.phantomptr.com",
     "branch": "main",
-    "downloads": 737524,
+    "downloads": 769057,
     "install": null
   },
   {
@@ -846,7 +846,7 @@
       "date": "2026-07-17",
       "title": "",
       "assets": 1,
-      "downloads": 1456,
+      "downloads": 1459,
       "notes": "Initial release.",
       "files": [
         {
@@ -869,7 +869,7 @@
     "issues": 4,
     "homepage": "",
     "branch": "main",
-    "downloads": 1456,
+    "downloads": 1459,
     "install": null
   },
   {
@@ -884,7 +884,7 @@
       "date": "2026-11-29",
       "title": "PS5SX2 2.62",
       "assets": 4,
-      "downloads": 60628,
+      "downloads": 62253,
       "notes": "(build vk-285-355) Performance improvements: up to 10% faster in our tests. NFS shares list their games again (broken in 2.60 and 2.61), and a game on a share can get a home screen tile. Up to 86 home screen game tiles (was 10). Restart the console once after updatin…",
       "files": [
         {
@@ -918,7 +918,7 @@
     },
     "pre": null,
     "updated": "2026-12-25",
-    "stars": 1815,
+    "stars": 1817,
     "archived": false,
     "language": "C++",
     "topics": [],
@@ -927,7 +927,7 @@
     "issues": 42,
     "homepage": "",
     "branch": "main",
-    "downloads": 347895,
+    "downloads": 349562,
     "install": null
   },
   {
@@ -942,7 +942,7 @@
       "date": "2026-12-02",
       "title": "",
       "assets": 3,
-      "downloads": 1893,
+      "downloads": 1925,
       "notes": "After updating, check your autoload settings. If a payload manager or autoloader starts Tailscale with the console, make sure it starts the new version, or the old one comes back after a restart. The easy way: keep that copy under a fixed name such as tailscale.elf and save the…",
       "files": [
         {
@@ -956,7 +956,7 @@
     },
     "pre": null,
     "updated": "2026-12-02",
-    "stars": 105,
+    "stars": 107,
     "archived": false,
     "language": "Go",
     "topics": [
@@ -972,7 +972,7 @@
     "issues": 5,
     "homepage": "",
     "branch": "main",
-    "downloads": 6342,
+    "downloads": 6376,
     "install": null
   },
   {
@@ -987,7 +987,7 @@
       "date": "2026-10-28",
       "title": "PS5-ECAM 5.1.0",
       "assets": 2,
-      "downloads": 16476,
+      "downloads": 16613,
       "notes": "Download PS5-ECAM-v5.1.0.zip (75.0 MB), on the releases branch. SHA-256: c6a0c0b50617d923a5e7a5cb37d799c746118342cd850d5bca634c3670a6562f From 3.0.0 or later, the app offers this update itself as it starts (Settings > Online > PS5-ECAM updates checks again). Otherwise extract th…",
       "files": [],
       "zips": [
@@ -1006,7 +1006,7 @@
       "date": "2026-11-12",
       "title": "EmulationStation (ES-DE) for Playtendoh",
       "assets": 1,
-      "downloads": 8657,
+      "downloads": 8862,
       "notes": "The optional EmulationStation launcher, downloaded from inside Playtendoh (Settings > Launcher). Not a Playtendoh release.",
       "files": [],
       "zips": [
@@ -1020,7 +1020,7 @@
       ]
     },
     "updated": "2026-12-28",
-    "stars": 596,
+    "stars": 597,
     "archived": false,
     "language": "C++",
     "topics": [
@@ -1036,7 +1036,7 @@
     "issues": 41,
     "homepage": "https://premohq.github.io/PlayTendoh/",
     "branch": "Playtendoh",
-    "downloads": 43617,
+    "downloads": 43960,
     "install": null
   },
   {
@@ -1051,7 +1051,7 @@
       "date": "2026-12-20",
       "title": "PoorDS4 v0.3.0",
       "assets": 6,
-      "downloads": 4141,
+      "downloads": 4261,
       "notes": "Download PoorDS4-v0.3.0.zip for the controller bridge, status and stop helpers, guides and checksums. What's new since v0.2.0 PS5 menus. Browse Control Center or Home without controlling your game. Release held buttons and center the sticks before returning to pla…",
       "files": [
         {
@@ -1096,7 +1096,7 @@
       "date": "2026-12-27",
       "title": "PoorDS4 v0.3.1-beta.7",
       "assets": 2,
-      "downloads": 1917,
+      "downloads": 2125,
       "notes": "Download PoorDS4.elf One ELF includes the controller bridge and dashboard. What's changed Recovery: prevents repeated reader restarts from an unconsumed reset file. Reset requests can retry stopped setup and are handled during reader recovery. Menus: guards…",
       "files": [
         {
@@ -1125,7 +1125,7 @@
     "issues": 33,
     "homepage": "",
     "branch": "main",
-    "downloads": 43263,
+    "downloads": 43643,
     "install": null
   },
   {
@@ -1140,7 +1140,7 @@
       "date": "2026-12-08",
       "title": "",
       "assets": 4,
-      "downloads": 9364,
+      "downloads": 9556,
       "notes": "What's Changed patch-web: keep UTF-8 bytes in HTML escaper (fixes non-ASCII patch names) by @CBOfeng in https://github.com/illusionyy/ps-patch-system/pull/39 Fix PS5 ShellCore hooks across firmware versions (1.xx-2.xx, 7.xx) by @drakmor in https://github.com/illusionyy/ps-patch-…",
       "files": [
         {
@@ -1172,16 +1172,16 @@
     },
     "pre": null,
     "updated": "2026-12-08",
-    "stars": 578,
+    "stars": 579,
     "archived": false,
     "language": "C++",
     "topics": [],
     "license": "Apache-2.0",
-    "forks": 41,
-    "issues": 20,
+    "forks": 42,
+    "issues": 23,
     "homepage": "",
     "branch": "main",
-    "downloads": 63066,
+    "downloads": 63282,
     "install": null
   },
   {
@@ -1196,7 +1196,7 @@
       "date": "2026-12-24",
       "title": "",
       "assets": 2,
-      "downloads": 97927,
+      "downloads": 101070,
       "notes": "Improvements Fixes the store not opening on PS5 firmware 14.23. The elevation helper is now built with Payload SDK v0.50 plus the commit that adds 14.23 kernel support, which also brings in 14.40 and 14.42 and the SDK's buffer-overflow and library-closing fixes. Links and docume…",
       "files": [],
       "zips": [
@@ -1211,7 +1211,7 @@
     },
     "pre": null,
     "updated": "2026-12-26",
-    "stars": 802,
+    "stars": 808,
     "archived": false,
     "language": "C++",
     "topics": [],
@@ -1220,7 +1220,7 @@
     "issues": 5,
     "homepage": "https://buymeacoffee.com/angelxex",
     "branch": "main",
-    "downloads": 386121,
+    "downloads": 389291,
     "install": null
   },
   {
@@ -1235,7 +1235,7 @@
       "date": "2026-08-05",
       "title": "fetchpkg-gui 1.0.4",
       "assets": 1,
-      "downloads": 2525,
+      "downloads": 2534,
       "notes": "",
       "files": [],
       "zips": [
@@ -1259,7 +1259,7 @@
     "issues": 0,
     "homepage": "",
     "branch": "main",
-    "downloads": 2525,
+    "downloads": 2534,
     "install": null
   },
   {
@@ -1274,7 +1274,7 @@
       "date": "2026-12-30",
       "title": "",
       "assets": 1,
-      "downloads": 497,
+      "downloads": 610,
       "notes": "Recompile with latest SDK (FW 14.42 support)",
       "files": [
         {
@@ -1288,7 +1288,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 187,
+    "stars": 188,
     "archived": false,
     "language": "C",
     "topics": [],
@@ -1297,7 +1297,7 @@
     "issues": 1,
     "homepage": "",
     "branch": "main",
-    "downloads": 17553,
+    "downloads": 17673,
     "install": null
   },
   {
@@ -1312,7 +1312,7 @@
       "date": "2026-12-29",
       "title": "PSFlyCast v1.4.8",
       "assets": 2,
-      "downloads": 1553,
+      "downloads": 1676,
       "notes": "New in v1.4.8 Added Anti-aliasing (Settings > Picture, a game's too; off by default): one setting for all of it. SMAA; MSAA 2x and 4x, new, which smooth 3D shapes as they are drawn and leave textures sharp, alone or with SMAA; and SSAA Performance, Balanced, Quality, Smooth and…",
       "files": [],
       "zips": [
@@ -1327,7 +1327,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 46,
+    "stars": 47,
     "archived": false,
     "language": "C++",
     "topics": [
@@ -1343,7 +1343,7 @@
     "issues": 1,
     "homepage": "",
     "branch": "main",
-    "downloads": 24428,
+    "downloads": 24588,
     "install": null
   },
   {
@@ -1358,7 +1358,7 @@
       "date": "2026-10-11",
       "title": "PSGFX 2.0",
       "assets": 1,
-      "downloads": 2134,
+      "downloads": 2152,
       "notes": "has a completely new look and a community icon library, and it works with the latest PS5 Upload. If you're updating from 1.1, this release also brings everything from 1.2 and 1.3, including home-screen music. Download: PSGFX-windows.zip below. Unzip it once and run PSG…",
       "files": [],
       "zips": [
@@ -1386,7 +1386,7 @@
     "issues": 7,
     "homepage": "",
     "branch": "main",
-    "downloads": 2612,
+    "downloads": 2632,
     "install": null
   },
   {
@@ -1401,7 +1401,7 @@
       "date": "2026-12-27",
       "title": "Porpoise 5.5",
       "assets": 3,
-      "downloads": 8352,
+      "downloads": 8817,
       "notes": "A brand-new Dolphin core, smoother menus, achievements you can see before you play, and an installer that sets everything up in one step. The new Dolphin core Porpoise now runs on Dolphin 2612, the newest Dolphin there is, released on December 25. All of Porpoise's…",
       "files": [
         {
@@ -1446,7 +1446,7 @@
     "issues": 48,
     "homepage": "https://www.ripalda.dev",
     "branch": "Main",
-    "downloads": 79124,
+    "downloads": 79596,
     "install": null
   },
   {
@@ -1461,7 +1461,7 @@
       "date": "2026-11-23",
       "title": "Orbit Store 1.9.7 (Beta)",
       "assets": 20,
-      "downloads": 176933,
+      "downloads": 179552,
       "notes": "This is the final release of Orbit. It keeps working as-is; there won't be further updates. See the pinned issue for details. Thank you. ❤️ --- 🎉 OrbitNet is coming soon: online multiplayer for jailbroken PS5s. From the developer of Orbit. Follow along at getorbitnet.com. Orbit…",
       "files": [
         {
@@ -1533,7 +1533,7 @@
     "issues": 56,
     "homepage": "https://orbitstore.dev",
     "branch": "main",
-    "downloads": 924910,
+    "downloads": 929472,
     "install": null
   },
   {
@@ -1548,7 +1548,7 @@
       "date": "2026-12-28",
       "title": "PSSwanStation build 34",
       "assets": 2,
-      "downloads": 1804,
+      "downloads": 1944,
       "notes": "New in build 34 A small build: a fault of the graphics driver, and firmware 14.20 to 14.42. Both come from the author's other titles, OGBox and Cemu-PS5. Added Firmware 14.20 to 14.42: PSSwanStation can leave its sandbox there, which USB drives, the disc d…",
       "files": [],
       "zips": [
@@ -1563,7 +1563,7 @@
     },
     "pre": null,
     "updated": "2026-12-28",
-    "stars": 48,
+    "stars": 49,
     "archived": false,
     "language": "C++",
     "topics": [],
@@ -1572,7 +1572,7 @@
     "issues": 1,
     "homepage": "",
     "branch": "ps5-port",
-    "downloads": 22511,
+    "downloads": 22653,
     "install": null
   },
   {
@@ -1587,7 +1587,7 @@
       "date": "2026-10-10",
       "title": "v1.0 welcome to pshare",
       "assets": 1,
-      "downloads": 3794,
+      "downloads": 3816,
       "notes": "PShare sends your PS5 captures where you want them, the moment you take them. Take a screenshot or save a clip with the Create button and PShare sends it to Discord, Telegram, catbox.moe, a USB drive, a shared folder on your PC or a dozen other places, automatically and in the b…",
       "files": [],
       "zips": [
@@ -1611,7 +1611,7 @@
     "issues": 20,
     "homepage": "",
     "branch": "main",
-    "downloads": 3794,
+    "downloads": 3816,
     "install": null
   },
   {
@@ -1626,7 +1626,7 @@
       "date": "2026-05-01",
       "title": "",
       "assets": 2,
-      "downloads": 15183,
+      "downloads": 15185,
       "notes": "New Loader UI: A clean graphical interface that replaces system notification spam with a dedicated log window for important status updates. In the event of an error, the UI automatically hides to reveal the full \"old style\" debug logs. Payload Manager (New Default ELF): It handl…",
       "files": [],
       "zips": [
@@ -1645,7 +1645,7 @@
       "date": "2026-12-08",
       "title": "v1.2.0",
       "assets": 2,
-      "downloads": 43809,
+      "downloads": 44162,
       "notes": "Changelog: Relapse: KASLR leak now works fully offline, no active network interface required (thanks @ufm42) Relapse: used by default on FW 7.00–13.60 regardless of network state (except 9.05, which uses Lapse) Updated elfldr to v0.28 Updated unified-autoloader to v0.1.8 include…",
       "files": [],
       "zips": [
@@ -1659,7 +1659,7 @@
       ]
     },
     "updated": "2026-12-29",
-    "stars": 1574,
+    "stars": 1575,
     "archived": false,
     "language": "JavaScript",
     "topics": [],
@@ -1668,7 +1668,7 @@
     "issues": 1,
     "homepage": "",
     "branch": "main",
-    "downloads": 516114,
+    "downloads": 516495,
     "install": null
   },
   {
@@ -1683,7 +1683,7 @@
       "date": "2026-12-16",
       "title": "",
       "assets": 3,
-      "downloads": 16873,
+      "downloads": 17266,
       "notes": "PS5: add support for SELF decryption on firmware 14.23 Fix file transfers and directory listings in active mode (PORT) Fix hang when switching from active to passive mode in the same session Only accept PORT addresses that belong to the connected client (prevents FTP bounce atta…",
       "files": [
         {
@@ -1703,7 +1703,7 @@
     },
     "pre": null,
     "updated": "2026-12-20",
-    "stars": 304,
+    "stars": 306,
     "archived": false,
     "language": "C",
     "topics": [],
@@ -1712,7 +1712,7 @@
     "issues": 3,
     "homepage": "",
     "branch": "master",
-    "downloads": 146766,
+    "downloads": 147180,
     "install": null
   },
   {
@@ -1727,7 +1727,7 @@
       "date": "2026-11-03",
       "title": "HyperHEN v0.9.5",
       "assets": 5,
-      "downloads": 3998,
+      "downloads": 4005,
       "notes": "HyperHEN 0.9.5 adds the confirmed 12.70 startup correction, manual PRX/SPRX game-module loading and ShadowMountPlus 1.7 beta11. Hyper's 7B Q5KM model has now completed a spoken reply, while remaining experimental with high latency and significant memory use. 12.7…",
       "files": [
         {
@@ -1765,7 +1765,7 @@
     "issues": 12,
     "homepage": "",
     "branch": "main",
-    "downloads": 19601,
+    "downloads": 19608,
     "install": null
   },
   {
@@ -1780,7 +1780,7 @@
       "date": "2026-10-14",
       "title": "exFAT2AMPR v1.104",
       "assets": 6,
-      "downloads": 1054,
+      "downloads": 1056,
       "notes": "exFAT2AMPR — convert your PS5 games to AMPR LZ4, right on the console Made by V-10 · LZ4 format: DLPSGAME · AMPR emulator: drakmor/ampremu · free software (GPL-3.0) Pick a game with the controller: the app compresses it on the PS5 and puts it where you want (internal SSD, M.2 SS…",
       "files": [
         {
@@ -1818,7 +1818,7 @@
     "issues": 0,
     "homepage": "",
     "branch": "main",
-    "downloads": 1342,
+    "downloads": 1344,
     "install": null
   },
   {
@@ -1833,7 +1833,7 @@
       "date": "2026-10-11",
       "title": "DPIv2.elf v1.0.0 - Direct PKG Installer",
       "assets": 2,
-      "downloads": 28925,
+      "downloads": 29134,
       "notes": ".elf - PS5 Shop Appkg Direct PKG Installer FW 1.00 - 13.60 download pkg files from ps5shopappkg website No etaHEN or onionHEN required. Usage Start kstuff on your PS5. Send DPIv2.elf with your payload injector or payloadmanager Open https://ps5shopappkg.pages.dev in your br…",
       "files": [
         {
@@ -1856,7 +1856,7 @@
     "issues": 0,
     "homepage": "",
     "branch": "main",
-    "downloads": 46902,
+    "downloads": 47129,
     "install": null
   },
   {
@@ -1871,7 +1871,7 @@
       "date": "2026-11-28",
       "title": "PS5Library v0.2.109",
       "assets": 4,
-      "downloads": 2382,
+      "downloads": 2409,
       "notes": "What's new Trailers that just play -Game trailers will start playing automatically when you highlight a game for 10 seconds. Some older games may occasionally play gameplay footage instead, due to the way we scrape the trailers. Game details filled in for you Descriptions, genre…",
       "files": [
         {
@@ -1894,7 +1894,7 @@
     "issues": 0,
     "homepage": "",
     "branch": "main",
-    "downloads": 12960,
+    "downloads": 12991,
     "install": null
   },
   {
@@ -1909,7 +1909,7 @@
       "date": "2026-10-25",
       "title": "PS5 Library 0.7.39",
       "assets": 3,
-      "downloads": 16114,
+      "downloads": 16249,
       "notes": "[!NOTE] REST MODE CURRENTLY WORKS ONLY ON INTERNAL STORAGE, NOT USB. USB SUPPORT IS IN PROGRESS. Keep the console awake for USB downloads and unpacking. Changes Upload a catalog file. Have a catalog as a .json file instead of an address? Open the library on your phone or compute…",
       "files": [
         {
@@ -1932,7 +1932,7 @@
     "issues": 9,
     "homepage": "",
     "branch": "main",
-    "downloads": 33626,
+    "downloads": 33765,
     "install": null
   },
   {
@@ -1947,7 +1947,7 @@
       "date": "2026-10-10",
       "title": "DIRECT STREAM FOR PLAYSTATION 5 v2.9.1 — Hardware Verified & Direct Link Engine",
       "assets": 3,
-      "downloads": 1424,
+      "downloads": 1427,
       "notes": "DIRECT STREAM FOR PLAYSTATION 5 (v2.9.1) Direct Stream for PlayStation 5 v2.9.1 is a major stability and performance release resolving numerous real-world bugs reported in v2.9.0, backed by complete live hardware validation across 32 comprehensive testing scenarios on physical P…",
       "files": [],
       "zips": [
@@ -1992,7 +1992,7 @@
     "issues": 11,
     "homepage": "https://github.com/ChillQuant/direct-stream-ps5/releases/tag/v2.8.0",
     "branch": "main",
-    "downloads": 2716,
+    "downloads": 2719,
     "install": {
       "dir": "",
       "zip": "PurePython",
@@ -2011,7 +2011,7 @@
       "date": "2026-12-29",
       "title": "PS4Mount 0.8.1",
       "assets": 2,
-      "downloads": 770,
+      "downloads": 876,
       "notes": "Changes Panel screenshot: convert from HDR with the right colors Settings screenshot: convert from HDR with the right colors Warn users updating from 0.7.x that folders must stay in the search list Describe pkgs used where they are instead of moved into the ps4 folder Refuse onl…",
       "files": [],
       "zips": []
@@ -2027,7 +2027,7 @@
     "issues": 14,
     "homepage": "",
     "branch": "main",
-    "downloads": 24494,
+    "downloads": 24623,
     "install": null
   },
   {
@@ -2042,7 +2042,7 @@
       "date": "2026-10-28",
       "title": "prospero-win v0.3.0",
       "assets": 2,
-      "downloads": 5709,
+      "downloads": 5778,
       "notes": "New Frame generation with MihawkGen, thanks to mihawk-99: [display] framegen = 2 (or 3, 4) shows 2x (3x, 4x) the frames a Vulkan game presents. DXVK, Zink and Vulkan games all work (#722). Direct3D 12 through vkd3d-proton 3.0.1: wine: {dxvk: true, vkd3d: true} in an install scri…",
       "files": [],
       "zips": [
@@ -2066,7 +2066,7 @@
     "issues": 26,
     "homepage": "",
     "branch": "main",
-    "downloads": 14744,
+    "downloads": 14816,
     "install": null
   },
   {
@@ -2081,7 +2081,7 @@
       "date": "2026-12-17",
       "title": "ps5-theme 2.05",
       "assets": 5,
-      "downloads": 2280,
+      "downloads": 2355,
       "notes": "Custom home-screen themes for jailbroken PS5 consoles on firmware 13.60 and below, and now an app on the console to choose them with the controller. Runs as an etaHEN plugin or on its own from any ELF loader. Tested on firmware 13.42, with etaHEN 2.5B (unified build) and from PS…",
       "files": [
         {
@@ -2120,7 +2120,7 @@
       "date": "2026-12-30",
       "title": "ps5-theme 2.30 (test build for 14.xx, pre-release)",
       "assets": 5,
-      "downloads": 539,
+      "downloads": 616,
       "notes": "This is a test build for firmware 14.00 to 14.42. It hasn't been tried on 14.xx yet. Consoles aren't offered it as an update, and PS5 Payload Manager doesn't list it. On 13.60 or below, use 2.05, or 2.25 for the newer features. PS5 Themes puts custom themes on the home screen of…",
       "files": [
         {
@@ -2154,7 +2154,7 @@
       ]
     },
     "updated": "2026-12-30",
-    "stars": 57,
+    "stars": 58,
     "archived": false,
     "language": "C",
     "topics": [],
@@ -2163,7 +2163,7 @@
     "issues": 3,
     "homepage": "",
     "branch": "main",
-    "downloads": 7449,
+    "downloads": 7608,
     "install": null
   },
   {
@@ -2173,43 +2173,43 @@
     "category": "PC Tool",
     "firmware": "",
     "stable": {
-      "tag": "2.3.0",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/tag/2.3.0",
-      "date": "2026-12-30",
-      "title": "BlackBox 2.3.0",
+      "tag": "2.3.1",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/tag/2.3.1",
+      "date": "2027-01-01",
+      "title": "BlackBox 2.3.1",
       "assets": 3,
-      "downloads": 29271,
-      "notes": "Supporter Links are here ⭐ Our biggest addition in 2.3.0. Support BlackBox (monthly, 6 months or lifetime) and unlock gold Supporter Links on game pages: Gold Supporter Link sources right on the game page, picked like any other source. Links stay private on the Bl…",
+      "downloads": 1402,
+      "notes": "Supporter Links are here ⭐ Support BlackBox (monthly, 6 months or lifetime) and unlock gold Supporter Links on game pages: Gold Supporter Link sources right on the game page, picked like any other source. Links stay private on the BlackBox server and unlock only f…",
       "files": [],
       "zips": [
         {
           "name": "PPSA11453.zip",
-          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.0/PPSA11453.zip",
-          "size": 69462717,
-          "sha256": "d2867e67e4b771aa1beb45412848c28bdf1ddf6aca0e5a13a34d86d3d5583bbf",
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.1/PPSA11453.zip",
+          "size": 69471622,
+          "sha256": "2fe3769cf7b3dad74fb32d0f01dd89d8294266f30a9fd7c7f56fdea3a75a7579",
           "kind": "app"
         },
         {
           "name": "update.zip",
-          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.0/update.zip",
-          "size": 69519634,
-          "sha256": "b5233d40b0d54153b7d30137dfedbc7f978797c60bbdc155fbe72a1aa8721c87",
+          "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.1/update.zip",
+          "size": 69317386,
+          "sha256": "d160a4a04e70c34ef526873485d36eb0ead23c66fb440fea5a67fa305bf5a6a1",
           "kind": "app"
         }
       ]
     },
     "pre": null,
     "updated": "2027-01-01",
-    "stars": 1217,
+    "stars": 1226,
     "archived": false,
-    "language": "Python",
+    "language": "JavaScript",
     "topics": [],
     "license": "GPL-3.0",
     "forks": 80,
     "issues": 39,
     "homepage": "https://blackboxps.com",
     "branch": "main",
-    "downloads": 513654,
+    "downloads": 521829,
     "install": null
   },
   {
@@ -2220,7 +2220,7 @@
     "firmware": "",
     "pre": null,
     "updated": "2027-01-01",
-    "stars": 422,
+    "stars": 423,
     "archived": false,
     "language": "Batchfile",
     "topics": [
@@ -2231,7 +2231,7 @@
     ],
     "license": "",
     "forks": 45,
-    "issues": 147,
+    "issues": 152,
     "homepage": "https://hencheats.vercel.app/",
     "branch": "master",
     "downloads": 0,
@@ -2294,7 +2294,7 @@
       "date": "2026-12-30",
       "title": "DualSense Shortcuts & Redesigned Path Management",
       "assets": 2,
-      "downloads": 3419,
+      "downloads": 4212,
       "notes": "Change logs: Add DualSense controller shortcuts with on-screen button hints (Issue #56): △ – Refresh files and storage information. □ – Toggle selection. Hold while moving or scrolling to select multiple items. L1 / R1 – Switch between storage paths. L2 / R2 – Copy or move selec…",
       "files": [
         {
@@ -2314,7 +2314,7 @@
     },
     "pre": null,
     "updated": "2026-12-30",
-    "stars": 541,
+    "stars": 544,
     "archived": false,
     "language": "C",
     "topics": [],
@@ -2323,7 +2323,7 @@
     "issues": 5,
     "homepage": "",
     "branch": "main",
-    "downloads": 96499,
+    "downloads": 97327,
     "install": null
   },
   {
@@ -2338,7 +2338,7 @@
       "date": "2026-11-10",
       "title": "VLC PS5 v0.6.1",
       "assets": 2,
-      "downloads": 9128,
+      "downloads": 9340,
       "notes": "VLC for PS5 v0.6.1 Share files and folders in playlists, Playlists on Home. --- What's new &nbsp; SMB files and folders in playlists In Browse, highlight a video or song on a share, press Options and pick Add to playlist. Highlight a folder, on the console or on a share, and pic…",
       "files": [
         {
@@ -2374,7 +2374,7 @@
     "issues": 8,
     "homepage": "",
     "branch": "main",
-    "downloads": 24012,
+    "downloads": 24224,
     "install": null
   },
   {
@@ -2389,7 +2389,7 @@
       "date": "2026-12-31",
       "title": "PS5 Cooling & System Center - Pro v2.17.8",
       "assets": 5,
-      "downloads": 229,
+      "downloads": 366,
       "notes": "Highlights The user ID next to each user of the saves: it is the name of the user's folder on the console, so you know the path when you back up by hand. Suggested by peppi01. Kraken Mount 0.6.5 is built in: it no longer writes to the drive while the console goes to rest, which…",
       "files": [
         {
@@ -2417,7 +2417,7 @@
       ]
     },
     "pre": null,
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "stars": 31,
     "archived": false,
     "language": "C",
@@ -2434,7 +2434,7 @@
     "issues": 1,
     "homepage": "",
     "branch": "main",
-    "downloads": 6329,
+    "downloads": 6467,
     "install": null
   },
   {
@@ -2449,7 +2449,7 @@
       "date": "2026-08-08",
       "title": "ProsperoPlayer 1.0",
       "assets": 1,
-      "downloads": 3704,
+      "downloads": 3725,
       "notes": "Install Jailbreak Inject ProsperoPlayerMediaLauncher.elf (autoload recommended) Wait for toast: ProsperoPlayer ready / Open from Media Home → Media → ProsperoPlayer 1.0 Note A brief not supported flash when opening the tile is normal if the player still opens.",
       "files": [
         {
@@ -2463,7 +2463,7 @@
     },
     "pre": null,
     "updated": "2026-08-08",
-    "stars": 25,
+    "stars": 26,
     "archived": false,
     "language": "C",
     "topics": [],
@@ -2472,7 +2472,7 @@
     "issues": 1,
     "homepage": "",
     "branch": "main",
-    "downloads": 3704,
+    "downloads": 3725,
     "install": null
   },
   {
@@ -2487,7 +2487,7 @@
       "date": "2026-12-19",
       "title": "EVO Player v0.14.5",
       "assets": 5,
-      "downloads": 3254,
+      "downloads": 3418,
       "notes": "One build for every PS5, an installable .pkg, the PS5 Media Remote and YouTube casting fixed. The same package now runs on a base PS5 and a PS5 Pro. EVO also ships as a .pkg that Software Update keeps current. The PS5 Media Remote drives EVO without a controller, Recordings show…",
       "files": [],
       "zips": [
@@ -2501,8 +2501,8 @@
       ]
     },
     "pre": null,
-    "updated": "2026-12-19",
-    "stars": 80,
+    "updated": "2027-01-01",
+    "stars": 82,
     "archived": false,
     "language": "C++",
     "topics": [
@@ -2514,11 +2514,11 @@
       "jellyfin"
     ],
     "license": "GPL-3.0",
-    "forks": 14,
-    "issues": 110,
+    "forks": 16,
+    "issues": 76,
     "homepage": "https://github.com/sainsaji/EVO-PLAYER-PS5/wiki",
     "branch": "main",
-    "downloads": 24538,
+    "downloads": 24703,
     "install": null
   },
   {
@@ -2579,7 +2579,7 @@
       "date": "2026-12-27",
       "title": "",
       "assets": 1,
-      "downloads": 8430,
+      "downloads": 8822,
       "notes": "CheatRunner v0.18.2 A compatibility update: CheatRunner is now built with the latest PS5 Payload SDK, adding support up to firmware 14.42. See the full changelog here: Changelog If you encounter any issues, please report them through GitHub or in our Discord server! --- ✨ Highli…",
       "files": [
         {
@@ -2593,7 +2593,7 @@
     },
     "pre": null,
     "updated": "2026-12-29",
-    "stars": 404,
+    "stars": 406,
     "archived": false,
     "language": "Assembly",
     "topics": [],
@@ -2602,7 +2602,7 @@
     "issues": 17,
     "homepage": "",
     "branch": "main",
-    "downloads": 69761,
+    "downloads": 70157,
     "install": null
   },
   {
@@ -2617,7 +2617,7 @@
       "date": "2026-12-27",
       "title": "RecompStore 4.0.3",
       "assets": 3,
-      "downloads": 42157,
+      "downloads": 44839,
       "notes": "RecompStore can now install bigger payloads: up to 256 MB, instead of 64 MB. Room for big one-file apps. Apps that come as a single large file can now be in the store. Sending a big payload uses very little memory. The store passes it to your payload loader piece by piece. Updat…",
       "files": [
         {
@@ -2639,7 +2639,7 @@
     },
     "pre": null,
     "updated": "2026-12-27",
-    "stars": 570,
+    "stars": 572,
     "archived": false,
     "language": "C++",
     "topics": [
@@ -2655,7 +2655,7 @@
     "issues": 26,
     "homepage": "https://recompstore.com",
     "branch": "main",
-    "downloads": 217029,
+    "downloads": 219729,
     "install": null
   },
   {
@@ -2670,7 +2670,7 @@
       "date": "2026-12-29",
       "title": "Spectrum Library 2.0.8",
       "assets": 1,
-      "downloads": 3472,
+      "downloads": 3739,
       "notes": "What's New • Saves: see the saves of every installed game. • Back up saves to the console, a USB drive or Google Drive. • Restore saves in the game, with an automatic safety backup of your current saves. • Recreate saves that are missing from the console f…",
       "files": [],
       "zips": []
@@ -2683,10 +2683,10 @@
     "topics": [],
     "license": "",
     "forks": 1,
-    "issues": 8,
+    "issues": 9,
     "homepage": "",
     "branch": "main",
-    "downloads": 6374,
+    "downloads": 6647,
     "install": null
   },
   {
@@ -2702,7 +2702,7 @@
       "date": "2026-10-18",
       "title": "ProsperoEden v1.005.000",
       "assets": 2,
-      "downloads": 46786,
+      "downloads": 46896,
       "notes": "This alpha keeps each game in a folder of its own with everything that belongs to it, gives cheats their own list, adds a speed limit and a second frame generation method, and fixes a lost graphics device and black boxes that spread over the picture. Performance and compatibilit…",
       "files": [],
       "zips": [
@@ -2716,7 +2716,7 @@
       ]
     },
     "updated": "2026-10-18",
-    "stars": 9,
+    "stars": 11,
     "archived": false,
     "language": "C++",
     "topics": [],
@@ -2725,7 +2725,7 @@
     "issues": 88,
     "homepage": "",
     "branch": "main",
-    "downloads": 174054,
+    "downloads": 174185,
     "install": null
   }
 ]
