@@ -379,17 +379,17 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.17.8.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/PS5_Cooling_System_Center_v2.17.8.elf",
-      "version": "v2.17.8",
-      "last_update": "2026-12-31",
+      "filename": "PS5_Cooling_System_Center_v2.17.9.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.9/PS5_Cooling_System_Center_v2.17.9.elf",
+      "version": "v2.17.9",
+      "last_update": "2027-01-02",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "category": "Homebrew",
-      "checksum": "88252b2ea7780bc3548e4822ba0de54ef1876a64f6f7c7f3b5ac4ecf3983fa27",
+      "checksum": "4b8e9107ea5f31cd59acce2390c44c02bcb39671a17981110b8b1980f561af71",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "details_url": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/main/README.md",
-      "release_notes": "Highlights The user ID next to each user of the saves: it is the name of the user's folder on the console, so you know the path when you back up by hand. Suggested by peppi01. Kraken Mount 0.6.5 is built in: it no longer writes to the drive while the console goes to rest, which…"
+      "release_notes": "Highlights Dump Forge 0.7.4 is built in: PS4 packages keep everything the game needs to start. DLC with only a licence key become packages the console installs. Installed DLC are recognised at once: installing a DLC no longer waits a minute and a half at the end. Changes Dump Fo…"
     },
     {
       "id": "ps5-game-compressor",
@@ -565,7 +565,7 @@
       "last_update": "2026-12-30",
       "description": "A file manager for PS5 with a web UI.",
       "category": "Homebrew",
-      "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
+      "checksum": "a67e978de362eac5f0b368fe86c8bfe9c8c60c06c6af573791d21992723137f8",
       "author": "owendswang",
       "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
       "details_url": "https://raw.githubusercontent.com/owendswang/ps5-web-file-manager/main/README.md",
